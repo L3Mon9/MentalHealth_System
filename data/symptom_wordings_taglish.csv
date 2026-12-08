@@ -1,0 +1,95 @@
+﻿symptom_key,bilingual_label,language,phrase,origin,clinical_validation
+low_mood,Feeling sad or empty / Malungkot o walang gana,Taglish,sobrang down ng mood ko,Project-authored wording example; no patient records,False
+low_mood,Feeling sad or empty / Malungkot o walang gana,Taglish,feeling empty ako lately,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Taglish,wala na akong interest sa hobbies ko,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Taglish,hindi ko na enjoy ang activities ko,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Taglish,nonstop ang overthinking ko,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Taglish,always worried ako kahit maliit na bagay,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Taglish,broken ang sleep ko gabi gabi,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Taglish,hirap akong mag fall asleep,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Taglish,super drained ako buong araw,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Taglish,low battery ang feeling ko palagi,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Taglish,hirap akong mag concentrate sa tasks,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Taglish,lagi akong distracted habang working,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Taglish,nag change ang appetite ko,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Taglish,wala akong appetite lately,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Taglish,feeling worthless ako palagi,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Taglish,sobrang guilty ako kahit di ko kasalanan,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Taglish,biglang may intense fear ako,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Taglish,nagpa panic ako out of nowhere,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Taglish,nagwi withdraw ako sa friends ko,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Taglish,ayoko munang makipag socialize lately,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Taglish,super tense ng muscles ko,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Taglish,laging tight ang shoulders ko,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Taglish,super irritable ako lately,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Taglish,madali akong ma annoy ngayon,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Taglish,restless ako kahit walang ginagawa,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Taglish,hindi ako maka relax lately,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Taglish,flat ang expression ko lately,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Taglish,parang expressionless ang face ko,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Taglish,unusually high ang energy ko,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Taglish,super energized ako compared sa usual ko,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Taglish,konti lang sleep ko pero full energy pa rin,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Taglish,barely natutulog pero hindi tired,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Taglish,racing ang mind ko lately,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Taglish,ang bilis ng thoughts ko nonstop,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Taglish,super fast ang speech ko,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Taglish,hindi maka keep up ang iba sa pagsasalita ko,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Taglish,feeling invincible ako unusually,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Taglish,parang may special powers ako,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Taglish,sobrang reckless ng decisions ko lately,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Taglish,impulsive ang spending ko beyond budget,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Taglish,unwanted thoughts ang paulit ulit sa mind ko,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Taglish,may intrusive images ako na ayaw ko,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Taglish,paulit ulit akong nagche check ng locks,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Taglish,may rituals akong inuulit para less anxious,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Taglish,after ng traumatic event nagsimula ito,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Taglish,affected pa rin ako ng past trauma,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Taglish,parang nire relive ko yung event,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Taglish,may vivid flashbacks ako lately,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Taglish,recurring ang bad dreams ko,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Taglish,nightmares nang nightmares gabi gabi,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Taglish,ina avoid ko ang trauma reminders,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Taglish,umiiwas ako sa places na trigger ng alaala,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Taglish,always on high alert ako,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Taglish,konting sound startled agad ako,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Taglish,may voices akong naririnig na others cannot hear,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Taglish,may nakikita akong figures na hindi makita ng iba,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Taglish,feeling ko others can read my mind,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Taglish,parang may secret messages para sa akin sa TV,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Taglish,disorganized ang thoughts ko,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Taglish,hindi coherent ang mga sentences ko,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Taglish,lagi kong nakakalimutan ang appointments ko,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Taglish,super forgetful ako sa daily tasks,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Taglish,disorganized ang daily tasks ko,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Taglish,hirap akong mag organize ng schedule,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Taglish,fidget nang fidget ako sa seat ko,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Taglish,hindi ako maka stay still,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Taglish,lagi akong nagi interrupt sa conversations,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Taglish,hirap akong mag wait ng turn ko,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Taglish,hirap akong mag read ng social cues,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Taglish,challenging sa akin ang back and forth conversation,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Taglish,sobrang distressed ako sa changes in routine,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Taglish,repetitive ang body movements ko,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Taglish,super intense ang focused interest ko,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Taglish,sobrang absorbed ako sa isang special interest,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Taglish,sensory overload ako sa crowded places,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Taglish,super sensitive ako sa textures,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Taglish,obsessed ako sa body shape ko,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Taglish,overwhelming ang fear ko sa weight gain,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Taglish,severe ang pag restrict ko ng food,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Taglish,nag skip ako ng meals dahil fear of weight gain,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Taglish,out of control ako during eating episodes,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Taglish,hindi ko ma stop ang binge eating ko,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Taglish,pinipilit kong mag vomit after meals,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Taglish,nagpu purge ako for weight control,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Taglish,distressing ang relationship ko with food,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Taglish,nakakasagabal sa life ko ang eating patterns ko,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Taglish,hirap akong mag regulate ng emotions,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Taglish,overwhelming ang emotional reactions ko,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Taglish,unstable ang close relationships ko,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Taglish,paulit ulit ang intense conflicts sa relationships ko,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Taglish,terrified ako na iiwan ako,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Taglish,overwhelming ang abandonment fear ko,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Taglish,longstanding na itong pattern sa life ko,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Taglish,since childhood paulit ulit na ang pattern na ito,Project-authored wording example; no patient records,False

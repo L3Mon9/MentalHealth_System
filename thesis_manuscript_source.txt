@@ -1,0 +1,1354 @@
+
+Evaluation and Optimization of Ensemble Learning Algorithms for Mental Health Prediction
+
+
+
+
+A Thesis Presented to the faculty of the College of
+Information Technology and Computer Studies
+Pamantasan ng Lungsod ng Muntinlupa
+Muntinlupa City
+
+
+
+
+
+In Partial Fulfillment of the Requirements of the Degree
+Bachelor of Science in Computer Science
+
+
+
+
+Abrenica, Leah May 
+Cuya, Raphael Rascel M.
+Dozado, Raymond 
+
+
+
+
+
+
+
+
+
+
+
+
+
+DECEMBER 2026
+
+
+
+
+i
+ABSTRACT
+Mental health prediction has become an important area of research due to the increasing use of machine learning in analyzing data and identifying patterns related to mental health conditions. However, the performance of machine learning algorithms may vary depending on dataset characteristics, feature selection, preprocessing techniques, and model parameters. This study, entitled “Evaluation and Optimization of Ensemble Learning Algorithms for Mental Health Prediction,” aims to evaluate and optimize selected machine learning and ensemble learning algorithms to determine their effectiveness in mental health classification.
+The study will focus on Logistic Regression, Random Forest, XGBoost, and an ensemble learning approach. Using a publicly available mental health dataset, the researchers will conduct data preprocessing, feature selection, model training, hyperparameter optimization, and performance evaluation. The selected algorithms will be compared using accuracy, precision, recall, F1-score, execution time, and other relevant computational measurements.
+An experimental research design will be employed to ensure that the selected algorithms are evaluated under consistent conditions. The results will be analyzed to determine whether ensemble learning provides better predictive performance than individual machine learning algorithms and how optimization techniques influence model performance.
+The study is expected to provide a comparative evaluation of the selected algorithms, identify their strengths and limitations, and determine possible improvements in predictive performance and model generalization. The findings may serve as a reference for students, researchers, and future developers conducting studies involving machine learning and mental health prediction.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ii
+APPROVAL SHEET
+This thesis entitled “Evaluation and Optimization of Ensemble Learning Algorithms for Mental Health Prediction,” prepared and submitted by Leah May H.  Abrenica, Raphael Rascel M. Cuya and Raymond Dozado, in partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Science, has been examined and is recommended for acceptance and approval for ORAL EXAMINATION.
+_______________________________
+MR. MELCHOR L. PAZ
+Thesis Adviser
+PANEL OF EXAMINERS
+Approved by the Committee on Oral Examination with a grade of ________.
+_______________________________
+MR. MELCHOR L. PAZ
+Chairperson
+
+_________________________
+KAYCE R. MENDEZ
+Member
+
+_________________________
+MANOLO A. BILOG
+Member
+
+Accepted and approved in partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Science.
+_______________________________
+ALAIN J. ANUEVO
+Dean, College of Information Technology and Computer Studies
+Date: ________________
+
+
+iii
+ACKNOWLEDGEMENT
+The researchers would like to express their sincere gratitude to everyone who contributed their time, knowledge, guidance, and support throughout the preparation of this study entitled “Evaluation and Optimization of Ensemble Learning Algorithms for Mental Health Prediction.”
+First and foremost, the researchers thank Almighty God for providing them with the strength, wisdom, patience, and determination to accomplish this academic undertaking.
+The researchers would also like to extend their deepest appreciation to their research adviser and instructors for their valuable guidance, constructive suggestions, and continuous encouragement throughout the development of this study. Their knowledge and recommendations have helped the researchers improve the quality and direction of their research.
+Special appreciation is also extended to the College of Information Technology and Computer Studies of Pamantasan ng Lungsod ng Muntinlupa for providing the academic environment and learning opportunities necessary for completing this research.
+The researchers are also grateful to their families and friends for their understanding, patience, encouragement, and unwavering support throughout the challenges encountered during the research process.
+Finally, the researchers would like to acknowledge everyone who directly or indirectly contributed to the completion of this study. Their assistance and encouragement have been valuable in making this research possible.
+The Researchers
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+iv
+DEDICATION
+This research is wholeheartedly dedicated to our beloved families, whose unconditional love, patience, sacrifices, and continuous encouragement have served as our source of strength throughout our academic journey.
+To our parents and guardians, who have supported us through every challenge and inspired us to pursue our goals with determination and perseverance, we offer our deepest gratitude.
+We also dedicate this work to our teachers, instructors, and research adviser, whose knowledge, guidance, and encouragement have helped us grow academically and personally.
+To our friends and classmates, who shared their support, ideas, and experiences throughout this journey, thank you for being part of this meaningful accomplishment.
+Above all, we dedicate this study to Almighty God for granting us the wisdom, strength, and perseverance to overcome difficulties and complete this research.
+This achievement is a reflection of the support, sacrifices, and encouragement of everyone who has been part of our journey.
+
+
+
+
+
+
+
+
+
+
+
+v
+EXECUTIVE SUMMARY
+Title of the Study: Evaluation and Optimization of Ensemble Learning Algorithms for Mental Health Prediction
+Researchers:
+Abrenica, Leah May
+Cuya, Raphael Rascel M.
+Dozado, Raymond
+Degree: Bachelor of Science in Computer Science
+Institution: Pamantasan ng Lungsod ng Muntinlupa
+Date: December 2026
+Overview of the Study
+This study focuses on evaluating and optimizing selected machine learning and ensemble learning algorithms for mental health prediction. It aims to determine how effectively different algorithms classify mental health-related data and whether combining multiple learning models can improve predictive performance.
+The study is motivated by the need to understand the differences in performance among machine learning algorithms when applied to mental health datasets. considering prediction results may be influenced by data quality, feature selection, preprocessing, and model parameters, evaluating and optimizing the selected algorithms is necessary.
+Objectives
+The primary objective of this research is to evaluate and optimize selected machine learning and ensemble learning algorithms for mental health prediction.
+Specifically, the study aims to:
+Identify suitable publicly available mental health datasets and relevant classification features.
+Optimize Logistic Regression, Random Forest, and XGBoost using appropriate techniques.
+Evaluate the algorithms using accuracy, precision, recall, and F1-score.
+Compare individual machine learning algorithms with ensemble learning approaches.
+vi
+Identify algorithmic limitations and possible improvements in predictive performance and generalization.
+Methodology
+The researchers will use an experimental research design. A publicly available mental health dataset will be selected and prepared through data preprocessing and feature selection.
+The selected algorithms will undergo training, testing, and optimization using Python and appropriate machine learning libraries, including Pandas, NumPy, Scikit-learn, and XGBoost.
+The algorithms to be evaluated are:
+Logistic Regression
+Random Forest
+XGBoost
+Ensemble Learning
+Their performance will be measured using accuracy, precision, recall, F1-score, and execution time. The results will be compared under consistent experimental conditions to identify differences in predictive performance.
+Expected Output
+The expected output of the study is a comparative evaluation of the selected machine learning and ensemble learning algorithms. The findings will identify which algorithm performs best based on the selected evaluation metrics and determine whether optimization and ensemble learning improve classification performance.
+The study will also identify possible challenges involving dataset quality, feature characteristics, class imbalance, parameter selection, and model generalization.
+Significance
+This research may benefit computer science students, academic researchers, and future machine learning developers by providing an experimental reference for evaluating and optimizing machine learning algorithms for mental health prediction.
+The study will focus on algorithmic experimentation and will not develop or deploy a clinical decision support system. Its findings will not be intended for professional diagnosis or treatment decisions.
+vii
+LIST OF FIGURES
+Figure 1. Input-Process-Output (IPO) Conceptual Framework- - - - - -- - - - - -- - - - 
+Figure 2. Research Methodology Flowchart- - - - - -- - - - - -- - - - - -- - -
+Figure 3. Context Diagram of the Experimental Environment- - - - - -- - - - - -- - - - -
+Figure 4. Algorithmic Structure of the Proposed Evaluation Process- - - - - -- - - - - -
+Figure 5. Logistic Regression Algorithm Flowchart- - - - - -- - - - - -- - - - - -- - -
+Figure 6. Random Forest Algorithm Flowchart- - - - - -- - - - - -- - - - - -- - -
+Figure 7. XGBoost Algorithm Flowchart- - - - - -- - - - - -- - - - - -- - -
+Figure 8. Ensemble Learning Algorithm Flowchart- - - - - -- - - - - -- - - - - -- - -
+Figure 9. Data Preprocessing Workflow- - - - - -- - - - - -- - - - - -- - -
+Figure 10. Model Training and Optimization Process- - - - - -- - - - - -- - - - - -- - -
+Figure 11. Accuracy Comparison of Selected Algorithms- - - - - -- - - - - -- - - - - -- - -
+Figure 12. Precision Comparison of Selected Algorithms- - - - - -- - - - - -- - - - - -- - -
+Figure 13. Recall Comparison of Selected Algorithms- - - - - -- - - - - -- - - - - -- - -
+Figure 14. F1-Score Comparison of Selected Algorithms- - - - - -- - - - - -- - - - - -- - -
+Figure 15. Execution Time Comparison of Selected Algorithms- - - - - -- - - - - -- - - - - 
+Figure 16. Execution Time vs. Dataset Size- - - - - -- - - - - -- - - - - -- - -
+
+
+
+
+
+
+viii
+LIST OF TABLES
+Table 1. Description of the Selected Mental Health Dataset- - - - - -- - - - - -- - - - - -- - -
+Table 2. Hardware Specifications Used in the Study- - - - - -- - - - - -- - - - - -- - -
+Table 3. Software and Libraries Used in the Study- - - - - -- - - - - -- - - - - -- - -
+Table 4. Selected Machine Learning and Ensemble Learning Algorithms- - - - - -- - - - -
+Table 5. Dataset Features and Descriptions- - - - - -- - - - - -- - - - - -- - -
+Table 6. Data Preprocessing Procedures- - - - - -- - - - - -- - - - - -- - -
+Table 7. Hyperparameter Settings for Logistic Regression- - - - - -- - - - - -- - - - - -- - -
+Table 8. Hyperparameter Settings for Random Forest- - - - - -- - - - - -- - - - - -- - -
+Table 9. Hyperparameter Settings for XGBoost- - - - - -- - - - - -- - - - - -- - -
+Table 10. Ensemble Learning Configuration- - - - - -- - - - - -- - - - - -- - -
+Table 11. Algorithm Evaluation Results- - - - - -- - - - - -- - - - - -- - -
+Table 12. Correctness Testing Results- - - - - -- - - - - -- - - - - -- - -
+Table 13. Time Efficiency of the Selected Algorithms- - - - - -- - - - - -- - - - - -- - -
+Table 14. Space Efficiency of the Selected Algorithms- - - - - -- - - - - -- - - - - -- - -
+Table 15. Accuracy, Precision, Recall, and F1-Score Comparison- - - - - -- - - - - -- - 
+Table 16. Comparative Analysis of the Selected Algorithms- - - - - -- - - - - -- - - - - -
+
+
+
+
+
+
+ix
+TABLE OF CONTENT
+PRELIMINARIES								Page(s)
+Title Page - - - - - - - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -   i
+Abstract - - - - - - - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- -  ii
+Approval Sheet - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - -  iii
+Acknowledgement - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -   iv
+Dedication - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -  v
+Executive Summary - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - -  vi
+List of Figures - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - -   viii
+List of Tables - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - -  ix
+Table of Content - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- -  x
+CHAPTER
+INTRODUCTION - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -- - -  1
+Background of the Study - - - - - -- - - - - -- - - - - -- - - - - -- - - - - - 2
+Statement of the Problem - - - - - -- - - - - -- - - - - -- - - - - -- - - - - - 3
+Objective of the Study- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Significance of the Study- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Scope and Limitation- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+
+REVIEW OF THE RELATED LITERATURE AND STUDIES
+Foundation of the Study- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Related Literature & Related Studies- - - - - -- - - - - -- - - - - -- - - 
+Synthesis- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Conceptual Framework- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Definition of Terms- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+
+METHODOLOGY
+Materials
+Hardware - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Software- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Data- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Methods
+Research design- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Research Question- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Population- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Methods of collecting data- - - - - -- - - - - -- - - - - -- - - - - -- -
+Data Analysis- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Context Diagram- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Algorithmic Structure- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Algorithm Flowchart- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+
+x
+Mathematical model- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+Evaluation- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+
+ 4.          RESULTS AND DISCUSSION 
+                                   Algorithm Description - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                                   Algorithm Structure - - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                                   Result of the Algorithm Evaluation- - - - - -- - - - - -- - - - - -- - - 
+
+5.          CONCLUSION AND RECOMMENDATION
+
+                              References- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                              Appendices- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                              Relevant Source Code- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                              Evaluation Tool Sample- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                              Sample input/output/Reports- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             Approved Title- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             Gantt Chart- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             User’s Guide- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             Request Letters- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             Adviser- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             Defense Panel- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             Language Editor- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+                             Endorsement for Title Presentation- - - - - -- - - - - -- - - - - -- - - - - -
+                             Endorsement for Oral Presentation- - - - - -- - - - - -- - - - - -- - - - - -- 
+                             Endorsement for Book Compilation- - - - - -- - - - - -- - - - - -- - - - - --
+                            Curriculum Vitae- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+
+
+
+References- - - - - -- - - - - -- - - - - -- - - - - -- - - - - -
+
+
+
+
+xi
+
+Chapter 1
+INTRODUCTION
+Mental health problems continue to affect people across different age groups and communities. Identifying patterns in mental health data can be difficult because the data may contain complex relationships, differences in individual responses, and multiple factors that influence outcomes.
+
+Machine learning provides methods for identifying patterns in data and performing classification and prediction. However, the performance of a machine learning model can be affected by the dataset, selected features, model parameters, and evaluation methods. Different algorithms may also produce different results when applied to the same mental health dataset.
+
+This study focuses on evaluating and optimizing machine learning and ensemble learning algorithms for mental health prediction. It will compare the performance of Logistic Regression, Random Forest, XGBoost, and ensemble learning methods. The study will also apply optimization techniques to improve model performance and evaluate the results using appropriate performance measures.
+
+This study is relevant because accurate and reliable machine learning models can help researchers better understand how different algorithms perform when working with mental health data. Comparing individual and ensemble learning algorithms can identify their strengths, weaknesses, and differences in predictive performance.
+
+The study is significant for computer science because it focuses on the evaluation and optimization of algorithms rather than the development of a real-world decision support system. The results may provide useful information for future researchers who want to improve machine learning models for mental health prediction and related classification tasks.
+
+Mental health prediction using machine learning can be challenging because mental health datasets may contain different patterns, relationships, and factors that influence prediction results. Individual machine learning algorithms may also have limitations in handling complex data and may produce different levels of accuracy.
+
+Therefore, this study aims to evaluate and optimize selected machine learning and ensemble learning algorithms for mental health prediction. Specifically, it will examine the performance of Logistic Regression, Random Forest, XGBoost, and ensemble learning methods.
+
+The study will address the following concerns:
+1. How well do the selected machine learning algorithms perform in predicting mental health conditions?
+2. How does ensemble learning compare with individual machine learning algorithms?
+3. How does optimization affect the performance of the selected algorithms?
+4. Which algorithm provides the best performance based on accuracy, precision, recall, and F1-score?
+5. What strengths and limitations can be identified from the performance of each algorithm?
+
+The beneficiaries of this study are primarily students, researchers, and future developers working in the fields of computer science, machine learning, and mental health data analysis. Researchers may use the findings as a reference for comparing and improving machine learning algorithms for mental health prediction.
+
+The study is also intended to contribute to academic research by providing an experimental comparison of different algorithms. It does not aim to develop or deploy a real-world decision support system. Instead, the study will use an experimental environment to train models, adjust parameters, compare algorithms, and evaluate their performance using appropriate datasets and performance measures.
+
+
+
+
+Background of the Study
+Mental health prediction involves analyzing data that may contain behavioral, demographic, psychological, or other relevant characteristics. Unlike some conventional classification problems, mental health datasets can contain complex relationships and variations that may affect the performance of machine learning algorithms. These characteristics make algorithm selection and optimization important considerations in developing reliable predictive models.
+
+Machine learning has been increasingly investigated for classification and prediction tasks involving mental health. Different algorithms may perform differently depending on the dataset, features, preprocessing techniques, and parameter settings. Evaluating these differences can help determine which approaches are more suitable for a particular classification task.
+
+Ensemble learning is particularly relevant because it combines multiple learning processes to improve predictive performance. Random Forest and XGBoost are examples of ensemble algorithms that can be compared with individual models such as Logistic Regression. Evaluating these models using metrics such as accuracy, precision, recall, and F1-score allows their performance to be measured systematically.
+
+Previous studies have investigated machine learning and artificial intelligence approaches in mental health-related applications. These studies provide a foundation for examining model performance, feature selection, classification methods, and optimization techniques. However, differences in datasets and experimental conditions can produce different results, making comparative evaluation important.
+
+In this study, the decision support environment is treated only as a testing and evaluation environment for the selected algorithms. 
+The primary focus is not the development or deployment of a clinical decision support system. Instead, the study focuses on implementing, optimizing, comparing, and evaluating algorithms to determine their performance in mental health classification. The findings may contribute to identifying algorithmic limitations and possible improvements in model performance and generalization.
+
+Statement of the Problem
+This study aims to evaluate and optimize selected machine learning and ensemble learning algorithms for mental health prediction. Specifically, it seeks to answer the following questions:
+
+1. How can Random Forest, XGBoost, and Logistic Regression be optimized for mental health classification?
+2. How do the selected algorithms perform based on accuracy, precision, recall, and F1-score?
+3. Does ensemble learning improve prediction performance compared with individual machine learning models?
+4. What algorithmic challenges arise when applying the selected models to mental health datasets?
+5. What improvements can be applied to increase model accuracy and generalization?
+
+Objective of the Study
+General Objective
+The general objective of this study is to analyze and evaluate ensemble learning algorithms for mental health prediction.
+
+
+Specific Objectives
+
+Specifically, the study aims to:
+
+1. Identify suitable mental health datasets and relevant features for classification.
+2. Optimize Random Forest, XGBoost, and Logistic Regression for mental health prediction tasks.
+3. Measure the performance of the selected algorithms using accuracy, precision, recall, and F1-score.
+4. Compare the performance of individual machine learning models with ensemble learning approaches.
+5. Identify algorithmic limitations and propose possible improvements to enhance model performance and generalization.
+
+Significance of the Study
+This study is significant because it provides a systematic evaluation of selected machine learning and ensemble learning algorithms for mental health prediction. By comparing Random Forest, XGBoost, and Logistic Regression under similar experimental conditions, the study can provide a clearer understanding of how different algorithms perform when applied to mental health classification tasks.
+For researchers, the study may serve as a reference for future research involving machine learning, ensemble learning, and mental health prediction. The results may help researchers understand how data preprocessing, feature selection, model parameters, and optimization techniques can affect predictive performance.
+For students and academic institutions, the study may provide an example of how machine learning algorithms can be implemented, optimized, and evaluated using a 
+structured experimental approach. It may also contribute to the development of learning materials and future research projects involving artificial intelligence and data-driven prediction.
+For machine learning practitioners, the findings may provide useful information about the strengths and limitations of Random Forest, XGBoost, and Logistic Regression when applied to mental health datasets. The comparison of accuracy, precision, recall, and F1-score may help identify areas where model optimization can improve predictive performance and generalization.
+For future developers of mental health prediction systems, the study may provide preliminary evidence regarding the performance and limitations of selected algorithms. However, the results are intended primarily for research and experimental evaluation and should not be interpreted as a substitute for professional mental health assessment or clinical decision-making.
+Overall, this study may contribute to a better understanding of how ensemble learning and model optimization techniques can be used in mental health classification. It may also provide a basis for future studies that use larger datasets, additional algorithms, and more advanced optimization and evaluation techniques.
+
+
+Scope and limitation
+This study focuses on the evaluation and optimization of selected machine learning and ensemble learning algorithms for mental health classification. The study will use suitable mental health datasets containing relevant demographic, behavioral, psychological, or other available features. The selected data will be prepared and processed before being used to train and evaluate the models.
+
+This  study will focus on four selected algorithms: Random Forest, XGBoost, Ensemble Learning, and Logistic Regression. These algorithms will be implemented and optimized by adjusting appropriate model parameters and applying suitable data preprocessing techniques. Their performance will be evaluated using accuracy, precision, recall, and F1-score. The study will compare the performance of the selected models to determine differences in their predictive capabilities and to examine whether ensemble learning approaches provide improvements compared with the individual machine learning model.
+This  study will also examine algorithmic challenges that may affect model performance, including differences in feature characteristics, parameter settings, data quality, and model generalization. The experimental environment will be used only for testing, optimization, comparison, and evaluation of the selected algorithms.
+However, study has several limitations. First, the findings will depend on the quality, size, characteristics, and availability of the selected datasets. Results obtained from one dataset may not necessarily apply to other mental health populations or datasets with different characteristics. Second, the study will be limited to the selected algorithms and evaluation metric, other machine learning, deep learning, or ensemble methods may produce different results but will not be the primary focus of this research.
+Third, the study will focus on predictive performance and will not establish whether the models can provide clinically valid diagnoses or treatment recommendations. The models will not replace mental health professionals or be used as an independent basis for clinical decisions. Fourth, factors such as dataset bias, missing information, class imbalance, feature quality, and differences in data collection methods may affect the results and generalizability of the models.
+Finally, the study will be conducted as an experimental evaluation rather than a real-world deployment. Issues related to clinical integration, patient monitoring, professional diagnosis, treatment decisions, and actual deployment in healthcare 
+institutions are outside the scope of this study. The findings should therefore be interpreted within the conditions of the selected datasets, algorithms, preprocessing methods, optimization techniques, and evaluation procedures used in the research.
+
+Chapter 2
+REVIEW OF THE RELATED LITERATURE AND STUDIES
+
+Foundation of the Study
+The study is founded on the principles of machine learning, classification, model optimization, and ensemble learning. Machine learning enables algorithms to identify patterns in datasets and use these patterns to generate predictions or classifications. In this study, these principles are applied to mental health datasets to examine the performance of selected algorithms.
+
+Machine Learning Classification
+Classification is a supervised machine learning task in which a model learns from labeled data and assigns new observations to predefined categories. For mental health prediction, classification algorithms can analyze relevant features and determine the corresponding classification outcome.
+The performance of a classification model can be affected by the quality of the dataset, selected features, preprocessing methods, and model parameters. Therefore, systematic evaluation is necessary to determine how different algorithms perform under the same experimental conditions.
+
+Logistic Regression
+Logistic Regression is a statistical and machine learning classification algorithm commonly used as a baseline model. It estimates the probability that an observation belongs to a particular class. Its relatively simple structure makes it useful for comparison with more complex algorithms.
+In this study, Logistic Regression serves as an individual model against which the performance of ensemble-based approaches can be compared.
+
+Random Forest
+Random Forest is an ensemble learning algorithm that combines multiple decision trees to produce a prediction. Each tree contributes to the final result, with the combined output helping reduce dependence on a single decision tree.
+For this study, Random Forest will be evaluated using the selected mental health dataset. Its performance will be measured and compared with Logistic Regression, XGBoost, and the selected ensemble approach.
+
+XGBoost
+XGBoost is a gradient boosting algorithm that builds models sequentially, with later models designed to improve errors made by earlier models. It is suitable for classification problems involving complex relationships among features.
+The study will evaluate XGBoost under the same experimental conditions used for the other selected algorithms. Its performance will be assessed using standard classification metrics.
+
+Ensemble Learning
+Ensemble learning combines multiple models or predictions to produce a final prediction. The purpose is to determine whether combining models can improve predictive performance compared with individual algorithms.
+In this study, ensemble learning is examined as an algorithmic approach rather than as part of a deployed decision support system. The performance of the ensemble approach will be compared with the individual models.
+
+Model Optimization and Evaluation
+Optimization involves adjusting model parameters and improving data preparation to obtain better predictive performance. The study may consider preprocessing, feature selection, and hyperparameter tuning as part of the optimization process.
+The selected models will be evaluated using accuracy, precision, recall, and F1-score. These metrics provide different measures of classification performance and allow the algorithms to be compared systematically.
+
+Related Literature & Related Studies
+Previous literature and studies provide a foundation for examining machine learning algorithms in mental health-related prediction tasks. The reviewed studies demonstrate that artificial intelligence and machine learning can be applied to datasets containing psychological, behavioral, and other relevant indicators.
+The literature also indicates that algorithm performance can vary depending on the dataset, selected features, preprocessing techniques, and model configuration. This supports the need for experimental comparison rather than assuming that one algorithm will perform consistently across different datasets.
+
+Studies involving ensemble learning provide additional support for examining algorithms such as Random Forest and XGBoost. Ensemble approaches combine multiple learning processes and may improve predictive performance under appropriate conditions. However, their effectiveness still needs to be evaluated using specific datasets and experimental settings.
+Other studies involving machine learning in mental health demonstrate the importance of selecting suitable features and evaluation methods. Since mental health datasets can contain different types of variables and may present challenges such as missing values, noise, or class imbalance, preprocessing and model optimization are important parts of the experimental process.
+The reviewed literature therefore supports the use of Logistic Regression, Random Forest, XGBoost, and ensemble learning as subjects for comparative evaluation. However, differences among datasets and experimental conditions mean that algorithm performance should be determined through actual testing rather than assumed from previous findings.
+For this reason, the present study focuses on implementing the selected algorithms in a controlled testing environment, optimizing their configurations, measuring their performance, and comparing their results using common evaluation metrics.
+
+Synthesis
+The reviewed literature and studies establish that machine learning can be applied to mental health-related classification and prediction tasks. They also demonstrate that algorithm performance can vary according to dataset characteristics, features, preprocessing techniques, and model parameters.
+The literature provides a basis for examining Logistic Regression, Random Forest, and XGBoost, as well as ensemble learning approaches. However, previous results cannot automatically determine which approach will perform best on the dataset used in the present study.
+Therefore, this study addresses the need for a controlled comparison of the selected algorithms. It will focus on data preprocessing, model optimization, training, testing, and performance evaluation using accuracy, precision, recall, and F1-score. The study will also examine whether ensemble learning provides performance improvements compared with individual models.
+The main contribution of the study is therefore the experimental evaluation and optimization of selected algorithms for mental health prediction, rather than the development of a deployed clinical decision support system.
+
+Conceptual Framework
+The conceptual framework follows the Input-Process-Output (IPO) model as its conceptual framework to illustrate the relationship between the dataset, the experimental procedures, and the expected results of evaluating and optimizing machine learning and ensemble learning algorithms for mental health prediction.
+The framework explains how the selected mental health dataset serves as the primary input, how the selected algorithms are implemented and optimized through a series of experimental processes, and how their predictive performance is evaluated to produce comparative results.
+
+Input
+The input consists of a suitable mental health dataset containing relevant features for classification. The dataset may include numerical and categorical variables related to mental health indicators. The selected dataset will be examined for data quality, missing values, and relevant features.
+The input includes the following:
+1.Mental health dataset.
+2.Relevant input features and target variable.
+3.Dataset characteristics and quality.
+4.Selected machine learning algorithms:
+Logistic Regression
+Random Forest
+XGBoost
+Ensemble Learning
+
+Process
+The process consists of data preprocessing, feature selection, model training, model testing, optimization, and algorithm comparison.
+The process includes:
+Data collection and dataset inspection.
+Data preprocessing and cleaning.
+Feature selection and preparation.
+Splitting the dataset into training and testing subsets.
+Implementation of Logistic Regression, Random Forest, and XGBoost.
+Development of the ensemble learning approach.
+Hyperparameter optimization.
+Model training and testing.
+Performance evaluation using accuracy, precision, recall, and F1-score.
+Comparative analysis of the selected algorithms.
+
+The models will be trained using the prepared training data and tested using the testing data. Appropriate optimization techniques may be applied to improve model performance. The results will then be evaluated using accuracy, precision, recall, and F1-score.
+
+Output
+The output consists of the prediction results and performance measurements of the selected algorithms. These results will be used to compare the algorithms, identify their limitations, determine the effect of optimization and ensemble learning, and identify possible improvements in model generalization.
+IPO Representation
+
+Figure 1. Input-Process-Output (IPO) Conceptual Framework
+The framework begins with a mental health dataset containing relevant features. The data undergoes preprocessing and feature selection before being used to train the selected machine learning algorithms. Logistic Regression, Random Forest, and XGBoost are trained and tested under the same experimental conditions. An ensemble approach is then evaluated to determine whether combining models can improve prediction performance.
+The resulting predictions are evaluated using accuracy, precision, recall, and F1-score. The performance results are compared to identify differences among the algorithms and determine the effects of optimization and ensemble learning. The final output consists of the prediction results, performance comparison, identified algorithmic limitations, and possible improvements.
+The framework is intended solely for algorithmic experimentation and evaluation. It does not represent the deployment of a clinical decision support system or a replacement for professional mental health assessment.
+
+Definition of Terms
+This section presents the definition of important terms used in the study entitled “Evaluation and Optimization of Ensemble Learning Algorithms for Mental Health Prediction.” These terms are defined conceptually and operationally to provide a clearer understanding of the concepts, methods, and techniques applied in the research.
+1. Accuracy – Refers to the measurement of how many predictions made by a machine learning model are correct compared with the total number of predictions. In this study, accuracy will be used to evaluate the overall classification performance of the selected algorithms.
+2. Algorithm – Refers to a set of computational instructions or procedures used to solve a particular problem. In this study, algorithms are used to process mental health data, identify patterns, and generate classification predictions.
+3. Classification – Refers to a supervised machine learning task that assigns data observations to predefined categories. In this study, classification is used to predict the designated mental health category based on the features available in the dataset.
+4. Data Preprocessing – Refers to the process of preparing raw data before using it for machine learning. In this study, it includes data cleaning, handling missing values, encoding categorical variables, and preparing features for model training.
+5. Dataset – Refers to an organized collection of data containing observations and corresponding features. In this study, the dataset contains relevant mental health information used to train, test, and evaluate the selected machine learning algorithms.
+6. Ensemble Learning – Refers to a machine learning approach that combines the predictions of multiple models to produce a final prediction. In this study, ensemble learning will be evaluated to determine whether combining different algorithms improves mental health classification performance.
+7. F1-Score – Refers to a performance metric that represents the harmonic mean of precision and recall. In this study, it will be used to assess the balance between correctly identifying positive observations and minimizing incorrect positive predictions.
+8. Feature Selection – Refers to the process of identifying the most relevant variables or characteristics from a dataset. In this study, feature selection may be applied to identify useful mental health-related features that can contribute to classification performance.
+9. Hyperparameter Optimization – Refers to the process of adjusting model settings to identify configurations that produce better predictive performance. In this study, it will be applied to Logistic Regression, Random Forest, and XGBoost to improve their classification results.
+10. Machine Learning – Refers to a branch of artificial intelligence that enables computers to learn patterns from data and generate predictions without being explicitly programmed for every possible outcome. In this study, machine learning is applied to analyze mental health datasets and perform classification tasks.
+11. Mental Health Prediction – Refers to the process of using available data and computational models to identify patterns associated with mental health-related categories. In this study, it involves applying selected machine learning algorithms to predict the target classification in the dataset. The predictions are intended for research purposes and not for clinical diagnosis.
+12. Model Evaluation – Refers to the process of measuring the performance of a trained machine learning model using established evaluation metrics. In this study, model evaluation will be conducted using accuracy, precision, recall, and F1-score.
+13. Logistic Regression – Refers to a supervised machine learning classification algorithm that estimates the probability of an observation belonging to a particular category. In this study, it will serve as an individual classification model for comparison with ensemble learning approaches.
+14. Precision – Refers to the proportion of correctly predicted positive observations among all observations predicted as positive. In this study, precision will be used to determine how reliable the positive classifications of each algorithm are.
+15. Random Forest – Refers to an ensemble learning algorithm that combines multiple decision trees to generate classification predictions. In this study, it will be implemented and optimized to evaluate its performance on the selected mental health dataset.
+16. Recall – Refers to the proportion of actual positive observations correctly identified by a classification model. In this study, recall will be used to measure the ability of each algorithm to identify positive classifications.
+17. Training Data – Refers to the portion of a dataset used to teach a machine learning model to recognize patterns and relationships. In this study, the training data will be used to develop the selected classification algorithms.
+18. Testing Data – Refers to the portion of a dataset reserved for evaluating a trained machine learning model using observations that were not used during training. In this study, it will be used to measure the predictive performance and generalization of the selected algorithms.
+19. XGBoost (Extreme Gradient Boosting) – Refers to an optimized gradient boosting algorithm that builds decision trees sequentially to improve prediction performance. In this study, it will be implemented and optimized to evaluate its effectiveness in mental health classification.
+20. Generalization – Refers to the ability of a machine learning model to perform accurately on new or previously unseen data. In this study, generalization will be examined through the evaluation of the selected models using testing data.
+21. Model Training – Refers to the process in which a machine learning algorithm learns patterns and relationships from the training dataset. In this study, it will be performed to develop the selected models for mental health classification.
+22. Model Optimization – Refers to the process of improving a model's configuration through parameter adjustment and other suitable techniques. In this study, it will be used to identify configurations that may improve the performance of the selected algorithms.
+23. Predictive Performance – Refers to the ability of a machine learning model to generate correct predictions based on input data. In this study, it will be measured using accuracy, precision, recall, and F1-score.
+24. Supervised Learning – Refers to a machine learning approach in which a model learns from labeled training data containing input features and their corresponding target outputs. In this study, supervised learning will be used to train the selected algorithms using the mental health dataset.
+25. Target Variable – Refers to the variable that a machine learning model attempts to predict or classify. In this study, it represents the designated mental health classification outcome contained in the selected dataset.
+
+Chapter 3
+METHODOLOGY
+Materials
+The required for this study consist of hardware, software, and datasets. These materials will support the implementation, training, optimization, testing and required for the experimental evaluation of ensemble learning algorithms.
+
+
+Hardware
+A researcher will use a computer or laptop capable of running Python programming tools and the required machine learning libraries. Hardware will be used for dataset processing, model development, haperparameter optimization and performance evaluation
+
+Hardware specifications of  the computer used during the experiment will be documented to provide information about the computational environment.
+
+The following hardware specifications will be recorded:
+Processor (CPU) – Responsible for executing the data processing, model training, and prediction operations.
+Random Access Memory (RAM) – Provides temporary memory required during dataset processing and model execution.
+Storage – Provides space for storing the dataset, source code, trained models, and experimental results.
+Operating System – Provides the environment for running the programming tools and machine learning libraries.
+Table 1. Hardware Specifications Used in the Study
+Hardware Component
+Specification
+Processor (CPU)
+To be determined
+RAM
+To be determined
+Storage
+To be determined
+Operating System
+To be determined
+
+
+The specifications will be updated based on the actual computer used during the implementation and experimentation.
+
+Software
+Reseacrher will use Python as the primary programming language for implementing and testing the machine selected algorithms. Several libraries will be used for data manipulation, preprocessing, model training , optimization and performance evaluation.
+
+The study will use appropriate machine learning and data-processing libraries, including:
+
+Python – The primary programming language used to implement the machine learning algorithms and perform experimental procedures.
+Pandas – Used for loading, organizing, cleaning, and manipulating the selected mental health dataset.
+NumPy – Used for numerical computations and mathematical operations during data processing and model evaluation.
+Scikit-learn – Used for implementing Logistic Regression and Random Forest, preprocessing data, splitting datasets, performing hyperparameter optimization, and evaluating model performance.
+XGBoost – Used for implementing the Extreme Gradient Boosting algorithm and adjusting its hyperparameters.
+Matplotlib – Used for creating graphs and visual representations of the experimental results.
+Seaborn – May be used for generating statistical visualizations, such as correlation heatmaps and classification performance comparisons.
+Jupyter Notebook or Google Colab – May be used as the development environment for writing, executing, and testing Python code.
+Table 2. Software and Libraries Used in the Study
+Software/Library
+Purpose
+Python
+Programming language
+Pandas
+Data manipulation
+NumPy
+Numerical computation
+Scikit-learn
+Machine learning and evaluation
+XGBoost
+Gradient boosting implementation
+Matplotlib
+Data visualization
+Seaborn
+Statistical visualization
+Jupyter Notebook/Google Colab
+Development environment
+
+
+The selected software will be used exclusively for experimental implementation and evaluation. The study will not deploy a clinical decision support system. The software environment will function only as an experimental testing environment. It will be used to train, test, optimize, and compare the selected algorithms. No clinical decision support system will be deployed to end users.
+
+Dataset
+The study will use an appropriate publicly available mental health dataset containing features relevant to the selected classification task. The dataset will be examined based on its size, variables, data types, missing values, and suitability for machine learning experimentation.
+
+The researchers will examine the dataset based on the following characteristics:
+Total number of observations or records.
+Number and types of input features.
+Target classification variable.
+Distribution of the target classes.
+Missing values and duplicate records.
+Numerical and categorical variables.
+Overall suitability for machine learning classification.
+The selected dataset must contain relevant mental health-related information and a clearly identified target variable.
+Table 3. Description of the Selected Mental Health Dataset
+Dataset Characteristics
+Description
+Datase Namr
+to be determined
+Dataset Source
+to be determined
+File Format
+CSV or Excel
+Number of Records
+to be determined
+Number of Features
+to be determined
+Target Variable
+to be determined
+Data Types
+Numerical and / or categorical
+Classification Type
+Binary or munlticlass
+Missing Values
+to be determined
+
+The actual dataset name, source, number of records, and features will be supplied after the researchers finalize their dataset selection.
+
+The selected dataset will serve as the basis for training and testing the algorithms.
+
+Figure 2.  Research Methodology Flowchart 
+
+
+Methods
+This section presents the research procedures and techniques that will be applied to accomplish the objectives of the study. It includes the research design, research questions, population, methods of collecting data, data analysis, context diagram, algorithmic structure, algorithm flowcharts, mathematical models, and evaluation procedures.
+Research design
+The study will employ a quantitative experimental research design supported by a comparative research approach. These designs are appropriate because the research focuses on implementing, optimizing, measuring, and comparing the predictive performance of selected machine learning and ensemble learning algorithms.
+The experimental approach will allow the researchers to train and test the selected algorithms using the same dataset, preprocessing procedures, and evaluation conditions. Meanwhile, the comparative approach will allow the researchers to determine the differences in predictive performance among Logistic Regression, Random Forest, XGBoost, and Ensemble Learning.
+
+The following research design approaches are considered in relation to the study:
+1. Experimental Research Design
+Experimental research design involves conducting controlled experiments to examine the performance of selected methods or models under defined conditions.
+In this study, the experimental research design will be used to implement, train, optimize, and evaluate the selected machine learning algorithms. The researchers will use the same prepared dataset and consistent evaluation procedures to ensure a fair comparison.
+The algorithms will undergo hyperparameter optimization to identify configurations that may improve their predictive performance. Their results will be measured using accuracy, precision, recall, F1-score, training time, prediction time, and memory consumption.
+This design is appropriate because the study aims to examine how different algorithms perform under controlled experimental conditions and determine whether optimization improves their classification results.
+2. Design and Development Research
+Design and Development Research focuses on designing, developing, and evaluating a product, system, software application, or technological solution.
+Although the present study involves implementing machine learning algorithms in Python, it does not primarily aim to develop a complete software application or deploy a real-world mental health prediction system.
+Instead, the implementation will serve as an experimental environment for testing and evaluating the selected algorithms. Therefore, Design and Development Research will not be used as the primary research design.
+3. Quasi-Experimental Design
+Quasi-Experimental Design examines the effects of an intervention or treatment without using complete random assignment of participants into experimental and control groups.
+This research design is commonly used in studies involving educational interventions, behavioral changes, and other real-world treatments.
+The present study will not involve human participants receiving an intervention or treatment. Instead, it will use an existing dataset to train and evaluate machine learning models. Therefore, Quasi-Experimental Design is not applicable as the primary research design.
+4. Comparative Research Design
+Comparative Research Design involves examining and comparing two or more methods, models, groups, or approaches based on selected criteria.
+In this study, the comparative research design will be used to evaluate the performance of Logistic Regression, Random Forest, XGBoost, and Ensemble Learning.
+The algorithms will be compared using the following criteria:
+Accuracy
+Precision
+Recall
+F1-score
+Training time
+Prediction time
+Memory usage
+Model size
+The results will be organized into tables and graphical representations to identify the strengths, weaknesses, and performance differences of the selected algorithms.
+This design is appropriate because one of the main objectives of the research is to determine whether ensemble learning provides better predictive performance than individual machine learning algorithms.
+5. Simulation-Based Research Design
+Simulation-Based Research involves creating a simulated environment to examine the behavior or performance of a system, process, or model.
+In this study, Python and its machine learning libraries will provide an experimental computing environment for implementing and evaluating the selected algorithms.
+However, the researchers will use an actual publicly available dataset rather than generating simulated mental health observations. Therefore, the study will not primarily follow a simulation-based research design.
+
+Selected Research Design
+Based on the nature and objectives of the study, Experimental Research Design and Comparative Research Design will be adopted as the primary approaches.
+Experimental Research Design will support the implementation, optimization, and testing of the selected algorithms, while Comparative Research Design will support the evaluation and comparison of their results.
+These approaches will ensure that the study follows a systematic and consistent procedure in determining the predictive performance of the selected machine learning and ensemble learning algorithms.
+
+Research Questions
+This study aims to evaluate and optimize selected machine learning and ensemble learning algorithms for mental health prediction.
+Specifically, it seeks to answer the following questions:
+How can Logistic Regression, Random Forest, and XGBoost be implemented and optimized for mental health classification?
+How do the selected algorithms perform based on accuracy, precision, recall, and F1-score?
+How does the performance of ensemble learning compare with individual machine learning algorithms?
+How does hyperparameter optimization affect the predictive performance of the selected algorithms?
+Which algorithm demonstrates the best overall performance based on the experimental results?
+What limitations and algorithmic challenges can be identified from the evaluation of the selected models?
+These questions will guide the implementation, optimization, and evaluation of the machine learning algorithms throughout the study.
+
+Population
+The population of this study will consist of all valid records or observations contained in the selected mental health dataset.
+The dataset will serve as the primary source of information for training, testing, and evaluating the machine learning algorithms. It may contain demographic, behavioral, psychological, and other relevant characteristics associated with the designated mental health classification.
+The reseacrhers will use an available and suitable secondary dataset rather than conducting direct interviews or surveys or experiments involving human participants. The dataset must contain relevant input features and a corresponding target variable that can be used for supervised machine learning classification.
+
+The researchers will select a dataset based on the following criteria:
+mental health classification.
+It must have a clearly identified target variable.
+It must contain sufficient observations for model training and testing.
+Its features must be accessible and understandable.
+It must be suitable for preprocessing and supervised machine learning.
+Its source and data documentation must be accessible for research reference.
+Before model training, the researchers will examine the dataset for missing values, duplicate records, inconsistent entries, and class distribution.
+The population size will depend on the actual number of valid observations available in the selected dataset. The observations will subsequently be divided into training and testing subsets.
+The training subset will be used to develop the models, while the testing subset will be reserved for evaluating their performance on previously unseen observations.
+
+
+Methods of Collecting Data
+This study will use secondary data collection as its primary method of obtaining information. The researchers will acquire an existing mental health dataset from an accessible and appropriate data repository or research source.
+The collected dataset will be used to implement and evaluate Logistic Regression, Random Forest, XGBoost, and Ensemble Learning.
+The dataset will contain relevant variables that can be used to train machine learning models and predict the designated mental health classification outcome.
+
+The data collection process will follow these procedures:
+1. Dataset Identification
+The researchers will identify and examine available mental health datasets from reliable sources. The selected dataset must contain relevant features and a target variable appropriate for classification.
+2. Dataset Acquisition
+The selected dataset will be obtained from its original source in an available format, such as CSV or Excel. The researchers will review its documentation and identify the meaning of its variables.
+3. Data Inspection
+The acquired dataset will be inspected to determine its structure, number of records, feature types, missing values, duplicate entries, and target variable distribution.
+4. Data Cleaning
+Unnecessary columns, duplicate records, and inconsistent entries will be addressed. Missing values will be handled using appropriate preprocessing techniques depending on the characteristics of the dataset.
+5. Data Preprocessing
+Categorical variables will be encoded when necessary, while numerical variables may undergo feature scaling depending on the requirements of the selected algorithms.
+6. Data Splitting
+The prepared dataset will be divided into training and testing subsets. The training data will be used to develop the models, while the testing data will be used to measure their performance on previously unseen observations.
+7. Model Implementation
+The researchers will implement Logistic Regression, Random Forest, XGBoost, and an ensemble learning approach using the prepared dataset.
+8. Model Optimization and Evaluation
+The researchers will apply hyperparameter tuning and evaluate each model using accuracy, precision, recall, and F1-score.
+All data processing and experiments will be conducted for academic and research purposes. If the dataset contains sensitive information, the researchers will follow the applicable data access, privacy, and ethical requirements.
+
+Data Analysis 
+The data analysis process will involve examining the characteristics of the selected dataset and evaluating the performance of the implemented machine learning algorithms. The researchers will use quantitative analysis to determine the predictive performance of Logistic Regression, Random Forest, XGBoost, and ensemble learning.
+The following procedures will be applied:
+1. Descriptive Data Analysis
+The dataset will be examined to determine the total number of observations, feature types, missing values, and distribution of the target classes.The researchers will use descriptive statistics to understand the characteristics and quality of the selected dataset.
+2. Data Preprocessing Analysis
+The researchers will examine the effects of data cleaning, categorical encoding, feature scaling, and other necessary preprocessing procedures on the dataset.The researchers will ensure that preprocessing operations are learned from the training data and applied consistently to the testing data to prevent data leakage.
+3. Model Training and Testing
+The selected algorithms will be trained using the training dataset and evaluated using the testing dataset.Logistic Regression, Random Forest, and XGBoost will independently learn patterns from the training data. Their trained models will then be used to generate predictions for the testing dataset.
+The Ensemble Learning approach will combine the predictions of the selected base models using a soft voting strategy.
+4. Hyperparameter Optimization
+Hyperparameter optimization will be conducted to identify suitable configurations for each selected algorithm.
+Grid Search or Random Search may be used to examine different parameter combinations.
+When cross-validation is applied, the optimization process will use only the training data. The testing dataset will remain reserved for the final evaluation.
+5. Comparative Performance Analysis
+The algorithms will be compared using the following performance measures:
+Accuracy
+Precision
+Recall
+F1-score
+Training time
+Prediction time
+Memory usage
+Model size
+The results will be organized into comparative tables and graphical representations to identify the differences among the selected algorithms.
+6. Interpretation of Results
+The researchers will measure the time and memory requirements of each algorithm.
+Training time will represent the duration required to develop a model, while prediction time will represent the duration required to generate classifications using the testing data.
+Memory usage and saved model size will also be recorded to examine the computational resources required by each algorithm.
+7. Execution Time Analysis Based on Dataset Size
+The researchers will examine the execution time of each algorithm using different dataset sizes obtained from the same source dataset.
+This procedure will determine how the computational requirements of the selected algorithms change as the number of observations increases.
+8. Interpretation of Results
+The final results will be analyzed to identify the strengths, weaknesses, and limitations of each algorithm.
+The researchers will determine whether hyperparameter optimization improves predictive performance and whether Ensemble Learning provides measurable improvements compared with individual machine learning algorithms.
+The interpretation will be based on actual experimental results rather than assumed performance values.
+
+
+Context Diagram
+The context diagram illustrates the interaction between the researchers, the selected mental health dataset, and the experimental machine learning environment.
+The researchers provide the dataset and configure the selected algorithms. The experimental environment processes the dataset, trains the models, performs optimization, and generates evaluation results.
+
+
+Figure 3. Context Diagram of the Proposed Experimental Environment
+The context diagram shows that the experimental environment serves as the central process of the study. It receives the prepared dataset and experimental configurations from the researchers. After processing the information, the environment produces prediction results and performance measurements that will be used for comparative analysis.
+
+
+Algorithmic Structure
+The algorithmic structure describes the organization and operation of the selected machine learning algorithms. It explains how the dataset will be processed and how each algorithm will generate classification predictions.
+The proposed experimental structure consists of the following stages:
+1. Input Dataset
+The system receives the selected mental health dataset containing relevant features and classification labels.
+2. Data Preprocessing
+The dataset undergoes cleaning, handling of missing values, categorical encoding, and feature preparation.
+3. Dataset Splitting
+The prepared data is divided into training and testing subsets.
+4. Individual Model Training
+The training dataset is provided to the following algorithms:
+Logistic Regression
+Random Forest
+XGBoost
+Each algorithm learns patterns from the training data and generates its own classification model.
+5. Ensemble Learning
+The predictions from the selected base models are combined using a defined ensemble strategy, such as soft voting, provided that the models produce compatible class probabilities.
+6. Model Optimization
+Hyperparameter tuning is performed to identify suitable configurations for the selected algorithms.
+7. Model Testing
+The trained and optimized models are evaluated using the testing dataset.
+8. Performance Evaluation
+The prediction results are evaluated using accuracy, precision, recall, and F1-score.
+9. Comparative Analysis
+The final performance measurements are compared to determine the most effective algorithm under the experimental conditions.
+
+
+
+Figure 4. Algorithmic Structure of the Proposed Evaluation Process
+
+
+Algorithm Flowchart
+The algorithm flowchart presents the step-by-step procedure that will be followed during the implementation and evaluation of the selected machine learning algorithms.
+The process begins with dataset acquisition and continues through data preprocessing, model training, optimization, and evaluation. The process ends when the performance results of the selected algorithms have been compared and interpreted.
+
+The flowchart illustrates the complete experimental procedure. Each algorithm will be trained and tested using the prepared dataset. Optimization will be performed to identify improved parameter configurations. The final results will be compared using the selected evaluation metrics.
+
+Mathematical Model
+The mathematical model describes the formulas and computational procedures used to represent the selected machine learning algorithms and evaluate their performance.
+The study will use the following mathematical representations:
+1. Logistic Regression
+Logistic Regression estimates the probability that an observation belongs to a particular class using the sigmoid function.
+
+P(Y = 1 | X) = 1 / 1+ e-z
+
+Where:
+P(Y =1|X)= exists Probability of belonging to class 1.
+e= Mathematical constant
+z= Linear combination of input features
+z =  0 + 1X1 + *** +  BnXn
+Where  0represents the intercept and  1 ,...,  n present the model coefficients.
+
+2.Random Forest
+Random Forest combines predictions from multiple decision trees to generate a final classification.
+Y = Mode (T1(X), T2(X), ... , Tn(X))
+Where: 
+Y= Final prediction class
+Ti(X)= Prediction of the i-th decision tree,
+n= Total number of decision trees.
+Mode= Most frequently predicted class.
+
+3. XGBoost
+XGBoost uses an additive boosting approach in which successive trees contribute to the prediction.
+Yi=kk=1   fk(Xi) 
+where:
+Yi= Predicted Output.
+Xi = Input observation.
+fk= Prediction function of the K-th tree
+K = Total number of trees.
+4.Ensemble Learning
+The study may use soft voting to combine the predicted probabilities of the selected classification models.
+Pensemble (Y= c|X)= 1/M  MΣj=1 Pj (Y=c|X)
+The final prediction is determined by selecting the class with the highest combined probability.
+Y=arg max  c  P  ensemble (Y= c|X )
+Where: 
+M= Number of base models.
+Pj= Predicted probability from the -th model.
+c= Possible classification category.
+arg max= Selection of the class with the highest probability.
+5. Hyperparameter Optimization
+Hyperparameter optimization aims to identify the parameter configuration that produces the best validation performance.
+∅* =agr max ø€ø  F1 ( ∅ )  
+Where:
+∅* = Best parameter configuration.
+∅ = Set of possible parameter configurations.
+F1 (∅) = Validation F1-s
+The F1-score is used as the optimization objective in this mathematical representation. The final evaluation will still consider all four performance metrics.
+
+
+Evaluation
+The evaluation process will determine the predictive performance of Logistic Regression, Random Forest, XGBoost, and ensemble learning. The researchers will use standard classification metrics to measure how accurately each model classifies observations from the testing dataset.
+The following evaluation metrics will be applied:
+1. Accuracy
+Accuracy measures the proportion of correctly classified observations out of the total number of observations
+
+Accuracy = TP + TN / TP +TN+FP+ FN
+
+2. Precision
+Precision measures the proportion of positive predictions that are actually positive.
+
+Precision =TP/ TP + FP
+
+3. Recall
+Recall measures the proportion of actual positive observations that are correctly identified by the model.
+
+Recall = TP / TP+ FN 
+
+4. F1-Score
+The F1-score represents the harmonic mean of precision and recall.
+
+F1=2 × Precision × Recall / Precision + Recall
+
+Where:
+Symbol
+Meaning
+TP
+True Positive
+TN
+True Negative
+FP
+False Positive
+FN
+False Negative
+
+
+For datasets containing more than two classes, the researchers will use an appropriate multiclass averaging method, such as macro-average or weighted-average, and clearly report the selected method.
+Performance Comparison
+The evaluation results will be presented in a comparative table to determine the performance differences among the selected algorithms.
+The following table presents the proposed format for recording the experimental results.
+Alogrimth
+Accuracy
+Precision 
+Recall
+F1-Score
+Logistic Regression
+TBD
+TBD
+TBD
+TBD
+Random Forest
+TBD
+TBD
+TBD
+TBD
+XGBoost
+TBD
+TBD
+TBD
+TBD
+Ensemble Learning
+TBD
+TBD
+TBD
+TBD
+
+TBD = To Be Determined. Actual values will be entered after model training and testing.
+
+
+The algorithm with the strongest overall performance will be identified based on the evaluation results. The researchers will also examine the differences between the optimized and non-optimized models to determine whether hyperparameter tuning improves predictive performance.
+The final evaluation will consider not only accuracy but also precision, recall, and F1-score to provide a more comprehensive assessment of each model. This is particularly important when the dataset contains imbalanced classification categories.
+The results will be used to identify the strengths and limitations of the selected algorithms and determine whether ensemble learning provides measurable improvements over individual machine learning models.
+Chapter 4
+RESULTS AND DISCUSSION
+This chapter presents the description, structure, implementation, and evaluation of the selected machine learning and ensemble learning algorithms for mental health prediction. It discusses the experimental results obtained from Logistic Regression, Random Forest, XGBoost, and the Ensemble Learning approach.
+The chapter also presents the comparison of the algorithms based on accuracy, precision, recall, and F1-score. The results will be used to determine the effectiveness of each algorithm, examine the impact of optimization, and identify which approach provides the best predictive performance on the selected mental health dataset.
+
+Algorithm Description
+This section describes the machine learning and ensemble learning algorithms implemented in the study. The selected algorithms are Logistic Regression, Random Forest, XGBoost, and Ensemble Learning. Each algorithm will be trained and tested using the same prepared mental health dataset to ensure a consistent comparison.
+
+
+Logistic Regression
+Logistic Regression is a supervised machine learning algorithm used for classification. It predicts the probability that an observation belongs to a particular category based on its input features.
+In this study, Logistic Regression will serve as the baseline algorithm for evaluating mental health classification performance. It will analyze the available features in the dataset and generate predictions based on the learned relationships between the input variables and the target variable.
+The algorithm will undergo preprocessing and hyperparameter optimization to identify suitable configurations. Its performance will then be evaluated using accuracy, precision, recall, and F1-score.
+
+Figure 5. Logistic Regression Algorithm Flowchart 
+
+
+Random Forest
+Random Forest is an ensemble learning algorithm that combines multiple decision trees to generate classification predictions. Each decision tree processes the input features, and their predictions are combined to determine the final classification.
+In this study, Random Forest will be used to examine how combining multiple decision trees performs in classifying mental health data. The algorithm will be optimized by adjusting selected hyperparameters, such as the number of trees, maximum tree depth, and minimum samples required for splitting.
+The trained model will be evaluated using the same performance metrics applied to Logistic Regression.
+Figure 6. Random Forest Algorithm Flowchart
+XGBoost
+XGBoost is a gradient boosting algorithm that builds decision trees sequentially. Each successive tree contributes to improving the predictions of the previous trees by learning from their errors.
+In this study, XGBoost will be implemented to examine its ability to identify patterns and relationships within the selected mental health dataset. Its hyperparameters, including learning rate, maximum tree depth, and number of estimators, may be adjusted during optimization.
+The algorithm's classification performance will be measured using accuracy, precision, recall, and F1-score.
+
+Figure 7. XGBoost Algorithm Flowchart
+
+Ensemble Learning
+Ensemble Learning is a machine learning approach that combines predictions from multiple models to produce a final classification result.
+In this study, ensemble learning will be used to examine whether combining the predictions of Logistic Regression, Random Forest, and XGBoost can improve mental health classification performance.
+The proposed ensemble approach will use soft voting, in which the predicted class probabilities of the base models are combined. The class with the highest average predicted probability will be selected as the final prediction.
+The ensemble model will also undergo evaluation using accuracy, precision, recall, and F1-score to determine whether it performs better than the individual algorithms.
+
+Figure 8. Ensemble Learning Algorithm Flowchart
+Algorithm Structure
+This section presents the overall structure of the proposed experimental process. It illustrates how the selected dataset will be processed and how the machine learning algorithms will be implemented, optimized, and evaluated.
+The experimental structure consists of five major stages:
+1. Data Input
+The process begins with the acquisition of the selected mental health dataset. The dataset contains the input features and target classification variable required for supervised learning.
+2. Data Preprocessing
+The dataset undergoes data cleaning, missing value handling, categorical encoding, and other necessary preparation procedures. These steps ensure that the data is suitable for model training.
+The prepared dataset is used to train Logistic Regression, Random Forest, and XGBoost. Their predictions are also combined through the proposed ensemble learning approach.
+4. Model Optimization
+Hyperparameter tuning is applied to identify suitable configurations for the selected models. The optimized models are then tested using the reserved testing dataset.
+5. Model Evaluation
+The performance of the algorithms is measured using accuracy, precision, recall, and F1-score. The results are compared to identify differences in predictive performance.
+
+Figure 4.5. Overall Algorithm Structure
+The structure demonstrates that the study follows a systematic experimental process. All selected algorithms will be evaluated under consistent data preparation and testing conditions to provide a fair comparison.
+Result of the Algorithm Evaluation
+This section presents the evaluation results of the selected machine learning and ensemble learning algorithms. The evaluation will focus on determining their predictive performance before and after optimization.
+The results will be analyzed using accuracy, precision, recall, and F1-score. These metrics will provide a basis for comparing the individual algorithms with the ensemble learning approach.
+Logistic Regression will be evaluated as the baseline classification model. Its performance will be measured using the testing dataset after training and optimization.
+The following table will present its evaluation results.
+Table 4.1. Logistic Regression Evaluation Results
+Evaluation Metric Before Optimization After Optimization
+Accuracy 
+TBD
+TBD
+Precision 
+TBD
+TBD
+Recell
+TBD
+TBD
+F1-Score
+TBD
+TBD
+
+
+The results will determine whether optimization improves the performance of Logistic Regression. The researchers will also examine whether the algorithm can effectively classify the observations in the selected mental health dataset.
+Random Forest will be evaluated based on its ability to combine multiple decision trees for classification. The researchers will examine its performance before and after hyperparameter optimization.
+Table 4.2. Random Forest Evaluation Results
+Evaluation Metric Before Optimization After Optimization
+Accuracy 
+TBD
+TBD
+Precision 
+TBD
+TBD
+Recall
+TBD
+TBD
+F1-Score 
+TBD
+TBD
+
+The results will be used to determine whether adjusting the Random Forest parameters improves classification performance. The researchers will also analyze its ability to recognize patterns in the dataset.
+Evaluation of XGBoost
+XGBoost will be evaluated based on its sequential boosting process and ability to improve classification predictions. The model will undergo hyperparameter optimization to identify a suitable configuration.
+Table 4.3. XGBoost Evaluation Results
+Evaluation Metric Before Optimization After Optimization
+Accuracy 
+TBD
+TBD
+Precision 
+TBD
+TBD
+Recall
+TBD
+TBD
+F1-Score 
+TBD
+TBD
+
+
+The evaluation will determine whether optimization improves the predictive performance of XGBoost. Its results will also be compared with Logistic Regression and Random Forest.
+Its performance will be evaluated to determine whether combining multiple models provides better classification results than using individual algorithms.
+Table 4.4. Ensemble Learning Evaluation Results
+Evaluation Metric Before Optimization After Optimization
+Accuracy 
+TBD
+TBD
+Precision 
+TBD
+TBD
+Recall
+TBD
+TBD
+F1-Score 
+TBD
+TBD
+
+The results will be used to determine whether the ensemble approach provides improvements in predictive performance. The researchers will also examine whether combining different algorithms produces more balanced classification results.
+Logistic Regression
+Random Forest
+TBD
+TBD
+XGBoost
+TBD
+TBD
+Ensemble Learning 
+TBD
+TBD
+
+The comparative evaluation will identify the differences in performance among the selected algorithms. The researchers will determine which algorithm achieves the strongest overall results based on the four evaluation metrics.
+The algorithm with the highest accuracy will demonstrate the greatest proportion of correct predictions. Meanwhile, precision and recall will provide additional information about positive classifications and the identification of actual positive observations. The F1-score will provide a balanced measure of precision and recall.
+The researchers will not rely on accuracy alone when identifying the best-performing algorithm, especially if the dataset contains imbalanced classes.
+Discussion of the Evaluation Results
+The evaluation results will provide information about the effectiveness of the selected algorithms when applied to mental health classification.
+Logistic Regression will serve as the baseline model, providing a reference for evaluating the performance of more complex algorithms. Random Forest will demonstrate how combining multiple decision trees affects classification performance, while XGBoost will demonstrate the effectiveness of sequential boosting.
+The Ensemble Learning approach will be examined to determine whether combining the predictions of the selected models provides improvements compared with individual algorithms.
+The final discussion will focus on the following:
+The algorithm with the highest accuracy.
+The algorithm with the highest precision.
+The algorithm with the highest recall.
+The algorithm with the highest F1-score.
+The performance improvement achieved through optimization.
+The differences between individual machine learning models and ensemble learning.
+The limitations and possible causes of differences in model performance.
+
+Correctness
+Correctness refers to the ability of each machine learning algorithm to produce accurate and reliable classification results based on the given dataset. In this study, correctness is evaluated using accuracy, precision, recall, and F1-score.
+These evaluation metrics are used to determine how effectively each algorithm classifies the mental health-related data.
+
+The following metrics are considered:
+- Accuracy measures the proportion of correctly classified instances out of all evaluated instances.
+- Precision measures how many instances predicted as positive are actually positive.
+- Recall measures how many actual positive instances are correctly identified by the model.
+- F1-Score represents the harmonic mean of precision and recall.
+
+The evaluation results will be used to compare the predictive correctness of Logistic Regression, Random Forest, XGBoost, and Ensemble Learning.
+
+Table 12. Correctness Evaluation of the Algorithms
+Algorithm 
+Accuracy (%)
+Precision (%)
+Recall (%)
+F1-Score (%)
+Logistics Regression
+TBD
+TBD
+TBD
+TBD
+Random Forest 
+TBD
+TBD
+TBD
+TBD
+XGBoost 
+TBD
+TBD
+TBD
+TBD
+Ensemble Learning 
+TBD
+TBD
+TBD
+TBD
+
+Discussion:
+Table 12 presents the correctness evaluation of the four selected algorithms. The results will show the differences in classification performance based on accuracy, precision, recall, and F1-score.
+
+The algorithm with the highest accuracy demonstrates the greatest overall proportion of correct predictions. However, precision, recall, and F1-score must also be considered to provide a balanced evaluation, particularly when the dataset contains an unequal distribution of target classes.
+
+The final determination of the most effective algorithm will be based on the actual evaluation results rather than accuracy alone.
+
+ Time Efficiency
+Time efficiency refers to the amount of time required by an algorithm to complete its training and prediction processes. It is an important consideration because machine learning algorithms may require different amounts of computational time depending on their structure, complexity, and dataset size.
+
+In this study, time efficiency is evaluated by measuring the training time and prediction time of each algorithm under the same experimental conditions.
+
+Training time refers to the duration required by the algorithm to learn patterns from the training dataset. Prediction time refers to the duration required to generate classifications from the testing dataset.
+
+Table 13. Time Efficiency Evaluation
+Algorithm 
+Training Time (seconds)
+Prediction Time (seconds)
+Total Time (seconds)
+Logistics Regression 
+TBD
+TBD
+TBD
+Random Forest 
+TBD
+TBD
+TBD
+XGBoost 
+TBD
+TBD
+TBD
+Ensemble Learning 
+TBD
+TBD
+TBD
+
+Discussion:
+Table 13 presents the time efficiency of the selected algorithms. The training and prediction times are compared to determine the computational time required by each model.
+
+An algorithm with a shorter training time may be more efficient during model development. Meanwhile, a shorter prediction time indicates that the algorithm can generate results more quickly when processing new data.
+
+The ensemble approach may require additional computational time because it combines predictions from multiple models. However, its actual efficiency must be determined through experimental measurement.
+
+ Space Efficiency
+Space efficiency refers to the amount of computer memory and storage resources required by an algorithm during model development and execution.
+
+In this study, space efficiency is evaluated by examining the memory consumption of each trained algorithm and, when applicable, the size of its saved model file.
+
+Memory consumption refers to the amount of RAM used during the training or prediction process. Model size refers to the storage space required to save the trained model.
+
+Table 14. Space Efficiency Evaluatio
+Algorithm 
+Memory Usage (MB)
+Model Size (MB)
+Space Efficiency(MB)
+Logistics Regression 
+TBD
+TBD
+TBD
+Random Forest 
+TBD
+TBD
+TBD
+XGBoost 
+TBD
+TBD
+TBD
+Ensemble Learning 
+TBD
+TBD
+TBD
+
+Discussion:
+
+Table 14  presents the space efficiency evaluation of the selected algorithms. The memory consumption and model size are examined to determine the resources required by each model.
+
+Algorithms with lower memory consumption and smaller model sizes may be more suitable for environments with limited computational resources. However, space efficiency should also be considered alongside predictive correctness and time efficiency.
+
+The ensemble approach may require more storage because it contains multiple trained models. Its actual resource requirements will depend on the number and configuration of the models included in the ensemble.
+
+Execution Time vs. Dataset Size
+This section examines how the execution time of each algorithm changes as the dataset size increases. The experiment aims to determine the scalability of Logistic Regression, Random Forest, XGBoost, and Ensemble Learning when processing different volumes of data.
+
+To ensure a fair comparison, all algorithms should be tested using the same dataset, preprocessing procedures, hardware environment, and experimental conditions. Different dataset sizes should be selected from the same source dataset.
+
+The execution time will be measured for each algorithm at different dataset sizes. Training time and prediction time should be recorded separately.
+
+Table 16. Execution Time Based on Dataset Size
+
+Dataset Size (Records)
+Logistics Regression (Records)
+Random Forest (Records)
+XGBoost (Records)
+Ensemble Learning (Records)
+100
+
+
+
+
+
+
+
+
+500
+
+
+
+
+
+
+
+
+1,000
+
+
+
+
+
+
+
+
+5,000
+
+
+
+
+
+
+
+
+10,000
+
+
+
+
+
+
+
+
+
+Note: The dataset sizes above are illustrative. Adjust them according to the actual number of records available in the dataset.
+Discussion:
+
+Table 16. presents the execution time of each algorithm at different dataset sizes. The results will demonstrate how computational requirements change as the number of records increases.
+
+The execution time may increase as the dataset becomes larger because the algorithms need to process more observations. However, the rate of increase may differ depending on the algorithm's computational complexity, implementation, and parameter configuration.
+
+Logistic Regression may provide relatively efficient training for certain datasets, while Random Forest and XGBoost may require additional processing depending on their configurations. Ensemble Learning may also require more execution time because it combines predictions from multiple trained models.
+
+The results will help identify which algorithm maintains better time efficiency as the dataset size increases.
+
+
+Figure 16. Execution Time vs. Dataset Size
+
+Insert a line graph showing:
+- X-axis: Dataset Size (Number of Records)
+- Y-axis: Execution Time (Seconds)
+- Lines: Logistic Regression, Random Forest, XGBoost, and Ensemble Learning
+
+The graph should use the actual measurements from Table 4.4.
+
+Comparison of Algorithms
+This section presents the overall comparison of the four selected machine learning algorithms based on correctness, time efficiency, and space efficiency.
+The comparison aims to determine the advantages and limitations of each algorithm and identify which approach provides the most suitable performance for the study.
+Table 4.5. Overall Comparison of Algorithms
+Evaluation Criteria 
+Logistics Regression 
+Random Forest 
+XGBoost 
+Ensemble Learning 
+Correctnes 
+Based on actual metrics
+Based on actual metrics
+Based on actual metrics
+Based on actual metrics
+Training Time 
+
+
+
+
+
+
+
+
+Prediction Time 
+
+
+
+
+
+
+
+
+Memory Usage 
+
+
+
+
+
+
+
+
+Model Size
+
+
+
+
+
+
+
+
+Overall Performance 
+
+
+
+
+
+
+
+
+
+Discussion:
+Table 4.5 summarizes the performance of Logistic Regression, Random Forest, XGBoost, and Ensemble Learning across the selected evaluation criteria.
+
+Logistic Regression serves as a baseline classification algorithm and provides a reference for comparing the performance of more complex models. Random Forest uses multiple decision trees to generate predictions, while XGBoost applies a boosting approach to improve predictive performance through sequential model learning.
+
+Ensemble Learning combines predictions from multiple classifiers to produce a final classification result. Its performance depends on the selected base models and the method used to combine their predictions.
+
+The overall comparison will determine which algorithm provides the most appropriate balance between correctness, time efficiency, and space efficiency. The final selection should be supported by the actual experimental findings.
+
+Summary of Findings
+
+The evaluation of the four selected algorithms focuses on three major performance criteria: correctness, time efficiency, and space efficiency. The study also examines execution time at different dataset sizes to understand how the algorithms respond to increasing data volume.
+
+Correctness is assessed using accuracy, precision, recall, and F1-score. Time efficiency is measured through training and prediction durations, while space efficiency is evaluated through memory consumption and saved model size.
+
+The comparison of these criteria will provide a basis for identifying the strengths and limitations of each algorithm. The final findings will establish which model performs most effectively for the study's mental health prediction task.
+
+All conclusions in this chapter must be finalized using the actual experimental results obtained from the implementation.
+
+
+
+
+
+References: 
+[1] Chung, J., & Teo, J. (2023). Single classifier vs. ensemble machine learning approaches for mental health prediction. Brain Informatics, 10(1), 1. https://doi.org/10.1186/s40708-022-00180-6⁠. 
+[2] Yadav, G., Bokhari, M. U., Alzahrani, S. I., Alam, S., & Shuaib, M. (2025). Emotion-Aware Ensemble Learning (EAEL): Revolutionizing mental health diagnosis of corporate professionals via intelligent integration of multi-modal data sources and ensemble techniques. IEEE Access, 13, 11494–11516. https://doi.org/10.1109/ACCESS.2025.3529032⁠. 
+[3] Shivaiah, S. K., Krishnappa, K., Boraiah, N. K., Shenoy, P. D., & Rajuk, V. K. (2024). Prediction of mental illness using ensemble model and grid search hyperparameter optimization. Bulletin of Electrical Engineering and Informatics, 13(5), 3726–3736. https://doi.org/10.11591/eei.v13i5.7309⁠. 
+[4] Sudha Rani, L., Sreedevi, P., Aswani, D., Rao, K. V. P., Dastagiraiah, C., & Pushpa Rani, K. (2025). Ensemble learning-based mental analysis and prediction of mental disorder. In 2025 International Conference on Sustainability, Innovation & Technology (ICSIT). https://doi.org/10.1109/ICSIT65336.2025.11293926⁠. 
+[5] Liu, P., & Yu, H. (2025). The exploration of integrated learning algorithms in the comprehensive evaluation of college students’ mental health and the optimization of education management. International Journal of High Speed Electronics and Systems. https://doi.org/10.1142/S012915642540525X⁠.
+[6] Razavi, M., Ziyadidegan, S., Mahmoudzadeh, A., Kazeminasab, S., Baharlouei, E., Janfaza, V., Jahromi, R., & Sasangohar, F. (2024). Machine learning, deep learning, and data preprocessing techniques for detecting, predicting, and monitoring stress and stress-related mental disorders: Scoping review. JMIR Mental Health, 11, e53714. https://doi.org/10.2196/53714⁠. 
+[7] Madububambachu, U., Ukpebor, A., & Ihezue, U. (2024). Machine learning techniques to predict mental health diagnoses: A systematic literature review. Clinical Practice and Epidemiology in Mental Health, 20, e17450179315688. https://doi.org/10.2174/0117450179315688240607052117⁠.
+
+
+
