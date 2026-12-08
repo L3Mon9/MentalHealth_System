@@ -1,0 +1,226 @@
+{
+  "purpose": "Curated medical-information topic library, not a clinically labeled training dataset",
+  "sources_checked": "8 December 2026",
+  "symptom_tags": 47,
+  "phrase_patterns": 924,
+  "information_topics": 12,
+  "literal_wording_examples": 658,
+  "wording_language_counts": {
+    "English": 282,
+    "Filipino": 282,
+    "Taglish": 94
+  },
+  "clinical_validation": false,
+  "translation_review": "Project-authored; independent language/clinical review pending",
+  "sources": {
+    "Self-care and seeking help": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health",
+    "Depression information": "https://www.nimh.nih.gov/health/publications/depression",
+    "Anxiety information": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+    "Sleep difficulties (NHS)": "https://www.nhs.uk/conditions/insomnia/",
+    "Breathing symptoms (NHS)": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+    "Chest pain (NHS)": "https://www.nhs.uk/symptoms/chest-pain/",
+    "Depression-related concerns / Mga sintomas na kaugnay ng depresyon": "https://www.nimh.nih.gov/health/publications/depression",
+    "Elevated-mood / bipolar-related assessment": "https://www.nimh.nih.gov/health/publications/bipolar-disorder",
+    "Anxiety / generalized-worry concerns": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+    "Panic attacks / panic-disorder concerns": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms",
+    "Obsessive-compulsive concerns / OCD information": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+    "Trauma-related / PTSD assessment": "https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd",
+    "Unusual perceptions / psychosis-spectrum assessment": "https://www.nimh.nih.gov/health/publications/understanding-psychosis",
+    "Attention / ADHD-related developmental assessment": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+    "Autism-related developmental differences / ASD information": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder",
+    "Eating-disorder concerns / Mga suliranin sa paraan ng pagkain": "https://www.nimh.nih.gov/health/publications/eating-disorders",
+    "Long-standing emotional / relationship-pattern assessment": "https://www.nhs.uk/mental-health/conditions/personality-disorder/",
+    "Emotion regulation / borderline-personality information": "https://www.nimh.nih.gov/health/topics/borderline-personality-disorder"
+  },
+  "topics": {
+    "depression": {
+      "title": "Depression-related concerns / Mga sintomas na kaugnay ng depresyon",
+      "any": [
+        "low_mood",
+        "loss_interest"
+      ],
+      "source": "https://www.nimh.nih.gov/health/publications/depression",
+      "en": "Persistent low mood and reduced enjoyment can occur with depression, grief, stress, or other problems. Matching these words does not establish major depressive disorder.",
+      "tl": "Ang matagal na lungkot at pagkawala ng interes ay maaaring may kaugnayan sa depresyon, pagdadalamhati, stress, o ibang sanhi. Hindi sapat ang text upang sabihing may major depressive disorder.",
+      "question_en": "How long has the low mood or loss of interest lasted, and how does it affect daily life?",
+      "question_tl": "Gaano na katagal ang lungkot o pagkawala ng interes, at paano nito naaapektuhan ang araw-araw?"
+    },
+    "bipolar": {
+      "title": "Elevated-mood / bipolar-related assessment",
+      "anchor": [
+        "high_energy",
+        "reduced_sleep_need"
+      ],
+      "companions": [
+        "high_energy",
+        "reduced_sleep_need",
+        "racing_thoughts",
+        "rapid_speech",
+        "grandiosity",
+        "risky_behavior"
+      ],
+      "minimum": 2,
+      "source": "https://www.nimh.nih.gov/health/publications/bipolar-disorder",
+      "en": "Unusual energy together with reduced need for sleep, racing thoughts, or risky changes warrants assessment for an elevated-mood episode. Bipolar disorder is one possibility a clinician may consider; medicines, substances, and other conditions can also contribute. Seek prompt care for marked changes or prolonged lack of sleep.",
+      "tl": "Ang di-karaniwang sigla kasabay ng kaunting pangangailangan sa tulog o mabilis na pag-iisip ay dapat masuri. Isa lamang sa posibleng titingnan ng propesyonal ang bipolar disorder; maaari ring may ibang sanhi.",
+      "question_en": "Is this a clear change from your usual self, and how many days has the higher energy or reduced need for sleep lasted?",
+      "question_tl": "Malinaw bang iba ito sa karaniwan mong sarili, at ilang araw nang mataas ang sigla o kaunti ang kailangan mong tulog?"
+    },
+    "gad": {
+      "title": "Anxiety / generalized-worry concerns",
+      "any": [
+        "worry"
+      ],
+      "source": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+      "en": "Persistent difficult-to-control worry can occur with anxiety disorders or stress. Generalized anxiety disorder requires a broader assessment, including duration and other causes; everyday worry is not enough for a diagnosis.",
+      "tl": "Ang matagal at mahirap kontroling pag-aalala ay maaaring may kaugnayan sa anxiety o stress. Kailangan ng mas malawak na pagsusuri bago matukoy ang GAD.",
+      "question_en": "Is the worry hard to control, and has it persisted across different situations over months?",
+      "question_tl": "Mahirap bang pigilan ang pag-aalala, at ilang buwan na ba ito sa iba’t ibang sitwasyon?"
+    },
+    "panic": {
+      "title": "Panic attacks / panic-disorder concerns",
+      "any": [
+        "panic"
+      ],
+      "source": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms",
+      "en": "Sudden fear may be a panic attack, but one attack does not establish panic disorder. Physical symptoms need medical assessment where appropriate; chest pain or breathing difficulty must not simply be assumed to be panic.",
+      "tl": "Ang biglaang takot ay maaaring panic attack, ngunit hindi ibig sabihing panic disorder agad. Huwag ipagpalagay na panic lang ang pananakit ng dibdib o hirap huminga.",
+      "question_en": "Do episodes arrive unexpectedly, and do you avoid situations because you fear another episode?",
+      "question_tl": "Biglaan bang dumarating ang mga episode, at may iniiwasan ka ba dahil natatakot kang maulit?"
+    },
+    "ocd": {
+      "title": "Obsessive-compulsive concerns / OCD information",
+      "any": [
+        "intrusive_thoughts",
+        "compulsions"
+      ],
+      "source": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+      "en": "Distressing unwanted thoughts or repeated rituals can occur with OCD and other difficulties. Intrusive thoughts are not the same as wanting to act on them. A clinician can assess distress, time spent, and the function of rituals.",
+      "tl": "Ang hindi gustong isipin o paulit-ulit na ritwal ay maaaring may kaugnayan sa OCD o ibang suliranin. Hindi katumbas ng kagustuhang kumilos ang pagkakaroon ng intrusive thoughts.",
+      "question_en": "How much time do these thoughts or rituals take, and do you feel driven to repeat an action to reduce distress?",
+      "question_tl": "Gaano karaming oras ang nauubos dito, at napipilitan ka bang ulitin ang isang kilos para mabawasan ang kaba?"
+    },
+    "ptsd": {
+      "title": "Trauma-related / PTSD assessment",
+      "anchor": [
+        "trauma",
+        "flashbacks"
+      ],
+      "companions": [
+        "trauma",
+        "flashbacks",
+        "nightmares",
+        "avoidance",
+        "hypervigilance"
+      ],
+      "minimum": 2,
+      "source": "https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd",
+      "en": "Intrusive memories and other persistent reactions after trauma may warrant PTSD assessment. Many reactions after trauma have other explanations. You do not have to describe the traumatic event in this chat.",
+      "tl": "Ang bumabalik na alaala at patuloy na epekto ng trauma ay maaaring kailangang suriin para sa PTSD. Hindi mo kailangang ikuwento ang detalye ng trauma rito.",
+      "question_en": "Without describing the event, how long have the reactions lasted and are they disrupting sleep or daily activities?",
+      "question_tl": "Hindi kailangan ang detalye ng pangyayari: gaano na katagal ang epekto, at naaapektuhan ba ang tulog o gawain mo?"
+    },
+    "psychosis": {
+      "title": "Unusual perceptions / psychosis-spectrum assessment",
+      "any": [
+        "hallucinations",
+        "unusual_beliefs",
+        "disorganized_thinking"
+      ],
+      "source": "https://www.nimh.nih.gov/health/publications/understanding-psychosis",
+      "en": "Hearing or seeing things others do not, or distressing changes in thinking, deserve prompt assessment. These can have several mental or physical causes and do not by themselves establish schizophrenia. The chat cannot verify whether a belief or perception is true.",
+      "tl": "Ang di-karaniwang naririnig, nakikita, o pagbabago sa pag-iisip ay dapat maipatingin agad. Maraming posibleng sanhi at hindi ito awtomatikong schizophrenia. Hindi kayang patunayan ng chat ang isang paniniwala o persepsyon.",
+      "question_en": "Is this new or worsening? If voices tell you to harm yourself or someone else, or you cannot stay safe, seek emergency help now.",
+      "question_tl": "Bago ba ito o lumalala? Kung may boses na nag-uutos na manakit o hindi ka ligtas, humingi agad ng emergency na tulong."
+    },
+    "adhd": {
+      "title": "Attention / ADHD-related developmental assessment",
+      "anchor": [
+        "concentration",
+        "forgetfulness",
+        "disorganization",
+        "hyperactivity",
+        "impulsivity"
+      ],
+      "companions": [
+        "concentration",
+        "forgetfulness",
+        "disorganization",
+        "hyperactivity",
+        "impulsivity"
+      ],
+      "minimum": 2,
+      "source": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+      "en": "A persistent combination of attention, organization, or impulse-control difficulties may warrant ADHD assessment. Sleep loss, anxiety, and other causes can look similar. A clinician reviews childhood history and functioning across settings.",
+      "tl": "Ang magkakasamang patuloy na hirap sa atensyon, pag-organisa, o pagpigil sa kilos ay maaaring kailangang suriin para sa ADHD. Maaari ring sanhi ang puyat, anxiety, o ibang kondisyon.",
+      "question_en": "Were these difficulties present in childhood, and do they occur in more than one setting, such as school, home, or work?",
+      "question_tl": "Naranasan mo na ba ito noong bata ka pa, at nangyayari ba sa higit sa isang lugar gaya ng bahay, paaralan, o trabaho?"
+    },
+    "autism": {
+      "title": "Autism-related developmental differences / ASD information",
+      "anchor": [
+        "social_communication"
+      ],
+      "companions": [
+        "repetitive_patterns",
+        "focused_interests",
+        "sensory_sensitivity"
+      ],
+      "minimum": 1,
+      "source": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder",
+      "en": "Social-communication differences together with repetitive patterns, focused interests, or sensory differences may be worth discussing in a developmental assessment. Shyness or sensory sensitivity alone cannot establish autism. Support should be tailored to the person’s needs.",
+      "tl": "Ang pagkakaiba sa pakikipag-ugnayan kasama ng paulit-ulit na kilos, interes, o sensory differences ay maaaring talakayin sa developmental assessment. Hindi sapat ang pagkamahiyain lamang upang sabihing autism.",
+      "question_en": "Have these differences been present since early development, and what support would help with daily life?",
+      "question_tl": "Mula pa ba sa maagang paglaki ang mga pagkakaibang ito, at anong suporta ang makatutulong sa araw-araw?"
+    },
+    "eating": {
+      "title": "Eating-disorder concerns / Mga suliranin sa paraan ng pagkain",
+      "any": [
+        "body_image",
+        "food_restriction",
+        "binge_eating",
+        "purging",
+        "eating_disturbance"
+      ],
+      "source": "https://www.nimh.nih.gov/health/publications/eating-disorders",
+      "en": "Marked restriction, binge eating, purging, or distress about weight or shape can occur with eating disorders. A clinician may consider anorexia nervosa, bulimia nervosa, binge-eating disorder, or another eating condition; text alone cannot determine the subtype. These concerns can be serious at any body size. Seek a medical assessment promptly.",
+      "tl": "Ang matinding paglilimita ng pagkain, binge eating, purging, o pag-aalala sa timbang ay maaaring may kaugnayan sa eating disorder. Hindi matutukoy sa text lamang ang eksaktong uri. Maaari itong maging seryoso anuman ang laki ng katawan; magpatingin sa propesyonal.",
+      "question_en": "Are you restricting food, losing control during eating, or purging? You do not need to share weight or calorie numbers. Seek urgent care for fainting, severe weakness, dehydration, or vomiting blood.",
+      "question_tl": "Nililimitahan mo ba ang pagkain, nawawalan ng kontrol, o nagpu-purging? Hindi kailangang magbigay ng timbang o calories. Magpa-urgent care kung nahihimatay, sobrang nanghihina, dehydrated, o sumusuka ng dugo."
+    },
+    "personality": {
+      "title": "Long-standing emotional / relationship-pattern assessment",
+      "anchor": [
+        "longstanding_patterns"
+      ],
+      "companions": [
+        "emotional_regulation",
+        "relationship_instability",
+        "abandonment_fear",
+        "risky_behavior"
+      ],
+      "minimum": 2,
+      "source": "https://www.nhs.uk/mental-health/conditions/personality-disorder/",
+      "en": "Long-standing difficulties with emotions, identity, impulses, and relationships deserve a careful professional assessment. Personality disorders, including borderline or antisocial patterns, cannot be assigned from a short chat or from anger, sadness, or conflict alone.",
+      "tl": "Ang matagal nang suliranin sa emosyon, pagkakakilanlan, pagpigil sa kilos, at relasyon ay nangangailangan ng maingat na pagsusuri. Hindi maaaring magtalaga ng personality disorder batay lang sa maikling chat o pag-aaway.",
+      "question_en": "Has this pattern persisted over years and across situations? Describe the impact rather than labeling yourself or another person.",
+      "question_tl": "Ilang taon na ba at sa iba’t ibang sitwasyon nangyayari ang pattern? Mas mabuting ilarawan ang epekto kaysa lagyan agad ng label ang sarili o ibang tao."
+    },
+    "borderline": {
+      "title": "Emotion regulation / borderline-personality information",
+      "anchor": [
+        "abandonment_fear"
+      ],
+      "companions": [
+        "emotional_regulation",
+        "relationship_instability"
+      ],
+      "minimum": 1,
+      "source": "https://www.nimh.nih.gov/health/topics/borderline-personality-disorder",
+      "en": "Intense abandonment fears alongside emotional or relationship instability can be a reason to discuss borderline-personality information with a clinician. Trauma and other conditions may overlap; a longitudinal assessment is needed.",
+      "tl": "Ang matinding takot maiwan kasabay ng problema sa emosyon o relasyon ay maaaring talakayin sa propesyonal. Maaaring may ibang sanhi; kailangan ng pagsusuri sa mas mahabang panahon.",
+      "question_en": "How long has this pattern affected your relationships and wellbeing?",
+      "question_tl": "Gaano na katagal naaapektuhan ng pattern na ito ang relasyon at kalagayan mo?"
+    }
+  }
+}

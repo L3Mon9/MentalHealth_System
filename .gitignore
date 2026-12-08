@@ -1,0 +1,9 @@
+.venv/
+.runtime-tmp/
+__pycache__/
+*.joblib
+*_metadata.json
+*_evaluation.csv
+experiments.db
+experiments.db-*
+research_runs/

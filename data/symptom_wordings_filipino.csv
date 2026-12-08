@@ -1,0 +1,283 @@
+﻿symptom_key,bilingual_label,language,phrase,origin,clinical_validation
+low_mood,Feeling sad or empty / Malungkot o walang gana,Filipino,parang ang bigat ng loob ko,Project-authored wording example; no patient records,False
+low_mood,Feeling sad or empty / Malungkot o walang gana,Filipino,lungkot na lungkot ako,Project-authored wording example; no patient records,False
+low_mood,Feeling sad or empty / Malungkot o walang gana,Filipino,lagi akong naiiyak,Project-authored wording example; no patient records,False
+low_mood,Feeling sad or empty / Malungkot o walang gana,Filipino,parang wala akong saya,Project-authored wording example; no patient records,False
+low_mood,Feeling sad or empty / Malungkot o walang gana,Filipino,ang baba ng pakiramdam ko,Project-authored wording example; no patient records,False
+low_mood,Feeling sad or empty / Malungkot o walang gana,Filipino,malungkot ang pakiramdam ko,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Filipino,hindi ko na naeenjoy ang dati kong gusto,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Filipino,wala na akong interes sa mga hilig ko,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Filipino,hindi na ako nasisiyahan sa mga gawain,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Filipino,nawalan ako ng gana sa mga libangan,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Filipino,ayoko na sa dati kong hilig,Project-authored wording example; no patient records,False
+loss_interest,Less interest in activities / Nawawalan ng interes,Filipino,hindi na nakakatuwa ang dati kong gusto,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Filipino,hindi ko mapigilan ang pag aalala,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Filipino,lagi akong nag aalala,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Filipino,parang laging may masamang mangyayari,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Filipino,kabado ako sa lahat,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Filipino,sobra akong mag isip ng problema,Project-authored wording example; no patient records,False
+worry,Worry or feeling on edge / Sobrang pag-aalala,Filipino,hindi matahimik ang isip ko sa pag aalala,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Filipino,gising ako halos buong gabi,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Filipino,hindi ako dalawin ng antok,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Filipino,putol putol ang tulog ko,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Filipino,lagi akong nagigising sa gabi,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Filipino,maaga akong nagigising at di na makatulog,Project-authored wording example; no patient records,False
+sleep,Sleep changes / Hirap o pagbabago sa pagtulog,Filipino,sobra ang tulog ko pero hirap pa rin,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Filipino,ubos ang lakas ko,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Filipino,lagi akong nanghihina,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Filipino,parang wala akong enerhiya,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Filipino,konting gawain pagod agad ako,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Filipino,nauubos agad ang lakas ko,Project-authored wording example; no patient records,False
+energy,Low energy / Madaling mapagod,Filipino,matamlay ako buong araw,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Filipino,hindi ako makapag concentrate,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Filipino,hindi ko matutukan ang ginagawa ko,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Filipino,lumilipad ang isip ko habang nag aaral,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Filipino,hirap akong makinig nang tuloy tuloy,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Filipino,hindi ko masundan ang binabasa ko,Project-authored wording example; no patient records,False
+concentration,Difficulty concentrating / Hirap mag-focus,Filipino,madaling mawala ang atensyon ko,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Filipino,nawala ang gana ko sa pagkain,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Filipino,wala akong ganang kumain,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Filipino,hindi ako nagugutom gaya ng dati,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Filipino,mas kaunti ang kain ko kaysa dati,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Filipino,mas marami ang kain ko kaysa dati,Project-authored wording example; no patient records,False
+appetite,Appetite changes / Pagbabago sa gana sa pagkain,Filipino,nagbago nang malaki ang gana ko sa pagkain,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Filipino,pakiramdam ko wala akong silbi,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Filipino,sinisisi ko ang sarili ko sa lahat,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Filipino,parang wala akong halaga,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Filipino,pakiramdam ko palpak ako bilang tao,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Filipino,lagi akong nakokonsensya nang sobra,Project-authored wording example; no patient records,False
+worthlessness,Worthlessness or guilt / Pakiramdam na walang halaga o may kasalanan,Filipino,ang tingin ko sa sarili ko walang kwenta,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Filipino,bigla akong natatakot nang sobra,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Filipino,parang nawawalan ako ng kontrol sa takot,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Filipino,sinusumpong ako ng matinding kaba,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Filipino,bigla akong kinakabahan nang matindi,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Filipino,may mga bugso ng sobrang takot,Project-authored wording example; no patient records,False
+panic,Sudden intense fear / Biglaang matinding takot,Filipino,hindi ko inaasahan ang biglaang takot,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Filipino,iniiwasan ko na ang mga kaibigan ko,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Filipino,ayoko nang makihalubilo,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Filipino,lumalayo ako sa pamilya ko,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Filipino,hindi na ako nakikipag usap sa mga tao,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Filipino,gusto ko na lang umiwas sa lahat,Project-authored wording example; no patient records,False
+social_withdrawal,Withdrawing from others / Paglayo sa mga tao,Filipino,ikinukulong ko ang sarili ko palayo sa iba,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Filipino,laging tensyonado ang mga kalamnan ko,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Filipino,naninigas ang balikat ko,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Filipino,tensyonado ang leeg ko,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Filipino,parang mahigpit ang mga kalamnan ko,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Filipino,lagi kong hinihigpitan ang katawan ko,Project-authored wording example; no patient records,False
+muscle_tension,Muscle tension / Paninigas o tensyon ng kalamnan,Filipino,ramdam ko ang tensyon sa katawan,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Filipino,mabilis uminit ang ulo ko,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Filipino,madali akong mapikon,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Filipino,konting bagay naiinis agad ako,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Filipino,mas mainitin ang ulo ko kaysa dati,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Filipino,madalas akong iritado,Project-authored wording example; no patient records,False
+irritability,Irritability / Madaling mainis,Filipino,lagi akong naiirita sa maliliit na bagay,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Filipino,hindi ako mapakali kahit nakaupo,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Filipino,parang lagi akong aligaga,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Filipino,hindi ako makapagpahinga nang payapa,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Filipino,hindi kumakalma ang katawan ko,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Filipino,lagi akong balisang balisa,Project-authored wording example; no patient records,False
+restlessness,Restlessness / Hindi mapakali,Filipino,hirap akong manatiling kalmado,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Filipino,parang wala nang emosyon ang mukha ko,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Filipino,sabi nila walang ekspresyon ang mukha ko,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Filipino,nabawasan ang pagpapakita ko ng damdamin,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Filipino,parang walang emosyon ang boses ko,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Filipino,hindi na halata sa mukha ang damdamin ko,Project-authored wording example; no patient records,False
+reduced_expression,Reduced emotional expression / Nabawasang pagpapakita ng emosyon,Filipino,mas kaunti ang ipinapakita kong emosyon,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Filipino,sobrang taas ng enerhiya ko kumpara sa dati,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Filipino,di pangkaraniwan ang sigla ko,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Filipino,sobrang sigla ko kaysa karaniwan,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Filipino,parang sobra ang aking lakas at sigla,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Filipino,masyado akong masigla nang di karaniwan,Project-authored wording example; no patient records,False
+high_energy,Unusually elevated energy / Di-karaniwang sobrang sigla,Filipino,parang sobrang taas ng mood ko,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Filipino,kaunti lang tulog ko pero masigla pa rin,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Filipino,halos walang tulog pero hindi ako pagod,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Filipino,kulang sa tulog pero hindi inaantok,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Filipino,konting tulog lang sapat na raw sa akin ngayon,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Filipino,halos hindi natutulog pero mataas pa rin ang sigla,Project-authored wording example; no patient records,False
+reduced_sleep_need,Less need for sleep without tiredness / Kaunting tulog pero hindi pagod,Filipino,mas kaunti ang kailangan kong tulog nang hindi napapagod,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Filipino,sobrang bilis ng takbo ng isip ko,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Filipino,sunod sunod ang ideya ko,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Filipino,hindi bumabagal ang mga iniisip ko,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Filipino,nagmamadali ang mga ideya sa utak ko,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Filipino,sabay sabay ang mabilis na mga isipin ko,Project-authored wording example; no patient records,False
+racing_thoughts,Racing thoughts / Mabilis at sunod-sunod na mga iniisip,Filipino,palipat lipat nang mabilis ang iniisip ko,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Filipino,sobrang bilis kong magsalita kaysa dati,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Filipino,hindi nila masundan ang bilis ng salita ko,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Filipino,hindi ko mapabagal ang pagsasalita ko,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Filipino,sunod sunod ang mabilis kong pananalita,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Filipino,parang kailangan kong magsalita nang magsalita,Project-authored wording example; no patient records,False
+rapid_speech,Very rapid speech / Di-karaniwang mabilis magsalita,Filipino,di pangkaraniwan ang bilis ng pagsasalita ko,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Filipino,pakiramdam ko hindi ako kayang talunin ninuman,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Filipino,pakiramdam ko may pambihirang kapangyarihan ako,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Filipino,di karaniwan ang sobrang taas ng tingin ko sa sarili,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Filipino,parang napakalaki ng kapangyarihan ko ngayon,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Filipino,pakiramdam ko mas espesyal ako kaysa lahat,Project-authored wording example; no patient records,False
+grandiosity,Unusually inflated self-confidence / Di-karaniwang labis na kumpiyansa,Filipino,labis na labis ang kumpiyansa ko kumpara sa dati,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Filipino,sumusugal ako sa mapanganib na desisyon,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Filipino,hindi ko pinag iisipan ang delikadong ginagawa ko,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Filipino,gumagastos ako nang padalos dalos,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Filipino,puro mapanganib na pasya ang ginagawa ko ngayon,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Filipino,hindi karaniwan ang pagiging padalos dalos ko,Project-authored wording example; no patient records,False
+risky_behavior,Unusual risky or impulsive behavior / Mapanganib o padalos-dalos na kilos,Filipino,ginagawa ko agad ang mapanganib na naiisip ko,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Filipino,may mga isipin akong ayaw ko pero bumabalik,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Filipino,pumapasok ang di ko gustong larawan sa isip,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Filipino,paulit ulit ang nakababahalang kaisipan,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Filipino,may pumapasok na isipin na hindi ko ginusto,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Filipino,hindi ko gusto ang paulit ulit na nasa isip ko,Project-authored wording example; no patient records,False
+intrusive_thoughts,Unwanted intrusive thoughts / Paulit-ulit na hindi gustong mga isipin,Filipino,binabagabag ako ng di gustong mga kaisipan,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Filipino,paulit ulit kong chine check ang kandado,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Filipino,paulit ulit kong tinitingnan ang pinto,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Filipino,kailangan kong ulitin ang ritwal para kumalma,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Filipino,inuulit ko ang kilos hanggang maging tama ang pakiramdam,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Filipino,naghuhugas ako nang paulit ulit para mawala ang kaba,Project-authored wording example; no patient records,False
+compulsions,Repetitive rituals/checking / Paulit-ulit na ritwal o pag-check,Filipino,napipilitan akong ulitin ang isang gawain,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Filipino,may pinagdaanan akong traumatikong karanasan,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Filipino,nagsimula ito matapos ang nakakatakot na pangyayari,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Filipino,nakaranas ako ng matinding trauma,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Filipino,may nasaksihan akong traumatikong pangyayari,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Filipino,naapektuhan ako ng nakaraang pang aabuso,Project-authored wording example; no patient records,False
+trauma,Experience or reminders of trauma / Karanasan o alaala ng trauma,Filipino,may epekto pa rin ang dating traumatikong karanasan,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Filipino,parang nauulit ang masamang pangyayari,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Filipino,biglang bumabalik ang matinding alaala,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Filipino,pakiramdam ko nasa dating pangyayari ulit ako,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Filipino,matingkad na bumabalik ang alaala ng trauma,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Filipino,parang nangyayari ngayon ang dating trauma,Project-authored wording example; no patient records,False
+flashbacks,Intrusive memories/flashbacks / Bumabalik na matitinding alaala,Filipino,binabalikan ako ng matitinding alaala,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Filipino,paulit ulit akong binabangungot,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Filipino,masasamang panaginip ang gumigising sa akin,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Filipino,lagi akong may nakakatakot na panaginip,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Filipino,bumabalik ang nakakabahalang panaginip,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Filipino,pare parehong bangungot ang nararanasan ko,Project-authored wording example; no patient records,False
+nightmares,Recurring nightmares / Paulit-ulit na bangungot,Filipino,binabagabag ako ng masasamang panaginip,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Filipino,iniiwasan ko ang mga nagpapaalala ng trauma,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Filipino,ayoko sa mga lugar na nagpapaalala ng pangyayari,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Filipino,umiiwas ako sa usapan tungkol sa trauma,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Filipino,iniiwasan ko ang may kaugnayan sa masamang pangyayari,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Filipino,lumalayo ako sa mga nagpapaalala ng nangyari,Project-authored wording example; no patient records,False
+avoidance,Avoiding reminders / Pag-iwas sa nagpapaalala ng karanasan,Filipino,ayokong harapin ang mga alaala ng trauma,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Filipino,lagi akong nakabantay sa panganib,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Filipino,konting tunog nagugulat agad ako,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Filipino,parang lagi akong naka alarma,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Filipino,hindi ako makaalis sa pagiging alerto,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Filipino,lagi akong nagbabantay sa posibleng banta,Project-authored wording example; no patient records,False
+hypervigilance,Constant alertness/easily startled / Laging nakaalerto o madaling magulat,Filipino,madali akong magulat kahit ligtas ang paligid,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Filipino,may naririnig akong boses na hindi naririnig ng iba,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Filipino,may nakikita ako na hindi nakikita ng iba,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Filipino,parang may nagsasalita kahit walang tao,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Filipino,may mga tunog akong naririnig na wala sa iba,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Filipino,may nakikita akong mga anino na wala raw sa iba,Project-authored wording example; no patient records,False
+hallucinations,Hearing/seeing things others do not / May naririnig o nakikitang hindi nararanasan ng iba,Filipino,may naririnig akong boses kahit mag isa ako,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Filipino,pakiramdam ko nababasa ng iba ang isip ko,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Filipino,naniniwala akong may mensahe sa telebisyon para sa akin,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Filipino,nababahala ako sa paniniwalang hindi sang ayon ang iba,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Filipino,pakiramdam ko may kumokontrol sa isip ko,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Filipino,parang may naglalagay ng isipin sa utak ko,Project-authored wording example; no patient records,False
+unusual_beliefs,Distressing unusual beliefs / Nakababahalang di-karaniwang paniniwala,Filipino,pakiramdam ko nagpapadala ng lihim na mensahe ang mga estranghero,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Filipino,hindi magkakaugnay ang mga sinasabi ko,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Filipino,hirap kong ayusin ang mga iniisip ko,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Filipino,magulo ang pagkakasunod ng isip ko,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Filipino,sabi nila hindi masundan ang pananalita ko,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Filipino,parang hindi nagtutugma ang mga pangungusap ko,Project-authored wording example; no patient records,False
+disorganized_thinking,Confused/disorganized thinking or speech / Magulong pag-iisip o pananalita,Filipino,di karaniwan ang pagkalito ng pag iisip ko,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Filipino,lagi kong nakakalimutan ang mga dapat gawin,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Filipino,madalas kong malimutan ang usapan,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Filipino,paulit ulit kong nakakalimutan ang bilin,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Filipino,lagi kong nalilimutan ang iskedyul,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Filipino,madali kong makalimutan ang gawain,Project-authored wording example; no patient records,False
+forgetfulness,Frequent forgetfulness / Madalas makalimot,Filipino,makakalimutin ako sa pang araw araw,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Filipino,hirap akong mag ayos ng mga gawain,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Filipino,hindi ko maorganisa ang iskedyul ko,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Filipino,nalilito ako sa pagkakasunod ng trabaho,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Filipino,hindi ko maplano nang maayos ang gagawin,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Filipino,magulo ang pag aasikaso ko sa responsibilidad,Project-authored wording example; no patient records,False
+disorganization,Difficulty organizing tasks / Hirap mag-organisa ng gawain,Filipino,hirap kong isaayos ang mga hakbang ng gawain,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Filipino,hindi mapirmi ang mga kamay at paa ko,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Filipino,galaw ako nang galaw kahit dapat nakaupo,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Filipino,lagi akong likot nang likot sa upuan,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Filipino,hindi ko mapatigil ang paglikot ko,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Filipino,sobra akong nagsasalita kahit hindi angkop,Project-authored wording example; no patient records,False
+hyperactivity,Restlessness/fidgeting / Hindi mapakali o laging kumikilos,Filipino,hindi ako mapirmi sa pagkakaupo,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Filipino,sumasabat ako bago matapos magsalita ang iba,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Filipino,hirap akong hintayin ang turno ko,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Filipino,nasasabi ko agad ang isip ko nang di naghihintay,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Filipino,nauuna ang kilos ko bago pag isipan,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Filipino,lagi akong sumisingit sa usapan,Project-authored wording example; no patient records,False
+impulsivity,Interrupting/difficulty waiting / Pagsabat o hirap maghintay,Filipino,nahihirapan akong maghintay ng pagkakataon ko,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Filipino,hirap kong unawain ang pahiwatig ng ibang tao,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Filipino,hirap ako sa palitang pag uusap,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Filipino,mula bata may pagkakaiba ako sa pakikipag ugnayan,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Filipino,hindi ko madaling maintindihan ang kilos at ekspresyon ng iba,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Filipino,matagal na akong nahihirapan sa pakikisalamuha,Project-authored wording example; no patient records,False
+social_communication,Social-communication differences / Pagkakaiba o hirap sa pakikipag-ugnayan,Filipino,hirap kong sundan ang pahiwatig sa usapan,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Filipino,paulit ulit ang parehong galaw ko,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Filipino,sobrang nababagabag ako kapag nagbabago ang routine,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Filipino,kailangan pareho lagi ang aking nakasanayan,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Filipino,may inuulit akong kilos ng katawan,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Filipino,hirap na hirap ako sa pagbabago ng nakasanayan,Project-authored wording example; no patient records,False
+repetitive_patterns,Repetitive movements/need for sameness / Paulit-ulit na kilos o mahigpit na routine,Filipino,paulit ulit akong umuugoy o kumakampay ng kamay,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Filipino,napakatindi ng pagtutok ko sa isang interes,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Filipino,halos iisang paksa lang ang matinding hilig ko,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Filipino,sobrang nakatuon ako sa tiyak na paksa,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Filipino,napakalakas ng hilig ko sa limitadong bagay,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Filipino,matindi ang pagkaabala ko sa iisang interes,Project-authored wording example; no patient records,False
+focused_interests,Intense focused interests / Matinding pagtutok sa tiyak na interes,Filipino,halos lahat ng oras ko ay sa tiyak na hilig,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Filipino,sobrang bigat sa pakiramdam ang malakas na ingay,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Filipino,hindi ko makayanan ang matitingkad na ilaw,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Filipino,hirap ako sa ilang tekstura sa balat,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Filipino,sobra akong sensitibo sa ilang tunog,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Filipino,naooverwhelm ako sa sabay sabay na tunog at ilaw,Project-authored wording example; no patient records,False
+sensory_sensitivity,"Sensory sensitivity / Sensitibo sa tunog, liwanag o haplos",Filipino,hindi ko matiis ang ilang haplos at pakiramdam,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Filipino,labis ang takot kong madagdagan ang timbang,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Filipino,umiikot ang isip ko sa hugis ng katawan ko,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Filipino,sobrang iniisip ko ang timbang ko buong araw,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Filipino,matindi ang pag aalala ko sa laki ng katawan ko,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Filipino,hindi mawala ang takot kong tumaba,Project-authored wording example; no patient records,False
+body_image,Distress/preoccupation about weight or shape / Matinding pag-aalala sa timbang o hugis ng katawan,Filipino,naaapektuhan ang buhay ko ng pag aalala sa hugis ng katawan,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Filipino,sobrang kaunti ng pinapayagan kong kainin,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Filipino,labis kong nililimitahan ang kinakain ko,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Filipino,nilalaktawan ko ang pagkain dahil takot tumaba,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Filipino,umiiwas akong kumain para kontrolin ang timbang,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Filipino,matindi ang paglilimita ko sa pagkain,Project-authored wording example; no patient records,False
+food_restriction,Marked food restriction / Matinding paglilimita sa pagkain,Filipino,halos ayaw kong payagang kumain ang sarili ko,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Filipino,nawawalan ako ng kontrol habang kumakain,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Filipino,may pagkakataong hindi ko mapatigil ang pagkain ko,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Filipino,marami akong kinakain na hindi ko makontrol,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Filipino,pakiramdam ko wala akong kontrol sa dami ng kinakain,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Filipino,paulit ulit ang di mapigilang sobrang pagkain,Project-authored wording example; no patient records,False
+binge_eating,Loss of control during eating / Hirap kontrolin ang maramihang pagkain,Filipino,may mga episode akong kain nang kain na hindi matigil,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Filipino,pinipilit kong isuka ang kinain ko,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Filipino,sinusuka ko ang pagkain para hindi tumaba,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Filipino,sinasadya kong magsuka matapos kumain,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Filipino,inaabuso ko ang pampadumi para bumawi sa kinain,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Filipino,pinipilit kong alisin ang kinain sa pamamagitan ng pagsusuka,Project-authored wording example; no patient records,False
+purging,Vomiting/purging to control weight / Pagsusuka o purging para kontrolin ang timbang,Filipino,nagpu purging ako para kontrolin ang timbang,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Filipino,matinding problema ang paraan ng pagkain ko,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Filipino,nakababahala ang relasyon ko sa pagkain,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Filipino,naaapektuhan ang buhay ko ng paraan ng pagkain ko,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Filipino,nakapipinsala na ang nakasanayan ko sa pagkain,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Filipino,matindi ang pagdurusa ko dahil sa paraan ng pagkain,Project-authored wording example; no patient records,False
+eating_disturbance,Distressing eating patterns / Nakababahalang pagbabago sa paraan ng pagkain,Filipino,magulo at nakababahala ang ugali ko sa pagkain,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Filipino,hirap akong pamahalaan ang matitinding damdamin,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Filipino,hindi ko makontrol ang bugso ng emosyon ko,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Filipino,hirap akong kumalma pagkatapos ng matinding damdamin,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Filipino,mabilis akong madaig ng emosyon,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Filipino,nahihirapan akong ayusin ang pabago bagong damdamin,Project-authored wording example; no patient records,False
+emotional_regulation,Difficulty managing emotions / Hirap kontrolin ang matitinding emosyon,Filipino,hirap kong pangasiwaan ang reaksyon ng damdamin ko,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Filipino,paulit ulit na magulo ang malalapit kong relasyon,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Filipino,pabago bago ang lapit at away sa relasyon ko,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Filipino,madalas matindi ang gulo sa mga relasyon ko,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Filipino,hindi matatag ang mga malalapit kong relasyon,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Filipino,paulit ulit na nagkakagulo ang samahan ko,Project-authored wording example; no patient records,False
+relationship_instability,Repeated relationship instability / Paulit-ulit na matinding problema sa relasyon,Filipino,palaging matindi ang alitan sa malalapit kong relasyon,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Filipino,matindi ang takot kong iwan ako ng iba,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Filipino,hindi ko kayanin ang isip na iiwan ako,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Filipino,sobrang natatakot akong mapag iwanan,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Filipino,nangingibabaw sa relasyon ang takot kong iwan,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Filipino,takot na takot akong iwanan,Project-authored wording example; no patient records,False
+abandonment_fear,Intense fear of abandonment / Matinding takot na iwan,Filipino,matinding kaba ang dulot ng posibilidad na iwan ako,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Filipino,ilang taon nang ganito ang pattern ko,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Filipino,mula kabataan paulit ulit na ang ganitong pattern,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Filipino,matagal nang mahirap baguhin ang ganitong ugali,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Filipino,matagal na itong pattern sa iba ibang sitwasyon,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Filipino,mula bata ganito na ang paulit ulit na pattern,Project-authored wording example; no patient records,False
+longstanding_patterns,Long-standing rigid patterns / Matagal nang paulit-ulit at mahirap baguhing pattern,Filipino,matagal nang nananatili ang ganitong nakasanayan,Project-authored wording example; no patient records,False
